@@ -1,0 +1,30 @@
+{
+  "modules": [
+    {
+      "id": ":app",
+      "kind": "app",
+      "dependsOn": [
+        ":feature:home",
+        ":core:designsystem"
+      ]
+    },
+    {
+      "id": ":feature:home",
+      "kind": "feature",
+      "dependsOn": [
+        ":core:designsystem",
+        ":core:model"
+      ]
+    },
+    {
+      "id": ":core:designsystem",
+      "kind": "core",
+      "dependsOn": []
+    },
+    {
+      "id": ":core:model",
+      "kind": "core",
+      "dependsOn": []
+    }
+  ]
+}

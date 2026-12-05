@@ -27,6 +27,78 @@
     "description": "Compare same host/model/tool permissions on identical tasks with fresh sessions and randomized ordering. Record actual tokens only from host telemetry, guide IDs, task count, checks, output quality and elapsed time. Verify fresh specialist contexts with task packet metadata; report missing telemetry. Never equate keyword recall with agent quality."
   },
   {
+    "id": "quality/architecture-review",
+    "path": "skills/quality/architecture-review/SKILL.md",
+    "keywords": [
+      "architecture",
+      "review",
+      "maintainability",
+      "code",
+      "health",
+      "coupling",
+      "cohesion",
+      "modular",
+      "reusable",
+      "clean",
+      "code"
+    ],
+    "description": "Review dependency graph, responsibilities, feature-to-core edges, public API surface, repeated widgets/logic, token violations and dead-code candidates. Prioritize findings by risk and evidence; separate observations from safe fixes. Use narrow independent task packets for large audits, not whole repo context. Compare before/after evidence and preserve behavior."
+  },
+  {
+    "id": "quality/dead-code-audit",
+    "path": "skills/quality/dead-code-audit/SKILL.md",
+    "keywords": [
+      "dead",
+      "code",
+      "unused",
+      "unreachable",
+      "orphan",
+      "obsolete",
+      "resource",
+      "imports",
+      "methods",
+      "symbols",
+      "detection",
+      "cleanup"
+    ],
+    "description": "Gather evidence from Android lint across relevant variants, Kotlin IDE or type-resolved Detekt, compiler warnings and references; include manifest, XML, navigation, WorkManager, DI, reflection, serialization, JNI, tests, source sets, public APIs and resource name lookup. Classify candidates as confirmed unused in verified scope, likely, or unknown; a text-search miss or R8 report alone is not proof. Do not delete public or indirect entry points without a contract check. Remove in small batches, rerun builds/tests/lint including minified release paths when relevant."
+  },
+  {
+    "id": "quality/dependency-hygiene",
+    "path": "skills/quality/dependency-hygiene/SKILL.md",
+    "keywords": [
+      "unused",
+      "dependency",
+      "gradle",
+      "version",
+      "catalog",
+      "dependency",
+      "analysis",
+      "r8",
+      "shrink",
+      "library",
+      "redundant"
+    ],
+    "description": "Inspect Gradle dependency graph and variant-specific usage; prefer version catalog for repeated versions, avoid redundant libraries. Use compatible dependency analysis plugin if already configured; advice may miss runtime, resources, annotation processing and generated usage. Verify runtimeOnly, tests, flavors, manifest/DI and packaging. Shrinking with R8 is not source deletion. Check release keep rules and tests before removals."
+  },
+  {
+    "id": "quality/duplicate-code-audit",
+    "path": "skills/quality/duplicate-code-audit/SKILL.md",
+    "keywords": [
+      "duplicate",
+      "redundant",
+      "redundancy",
+      "duplication",
+      "repeated",
+      "logic",
+      "code",
+      "clone",
+      "copy",
+      "paste"
+    ],
+    "description": "Find exact clones, repeated literals and semantic duplication via existing static tools or review. Group by behavior and change reasons, compare edge cases, state ownership and side effects. Use shared primitive or component if common contract exists, not broad flags or one giant utility. Preserve intentional variation, migrate callers, verify output and tests; measure removed copies and avoid unsupported percentage claims."
+  },
+  {
     "id": "quality/frame-budget",
     "path": "skills/quality/frame-budget/SKILL.md",
     "keywords": [

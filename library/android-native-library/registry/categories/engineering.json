@@ -60,6 +60,52 @@
     "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
   },
   {
+    "id": "engineering/modular-architecture",
+    "path": "skills/engineering/modular-architecture/SKILL.md",
+    "keywords": [
+      "modular",
+      "architecture",
+      "module",
+      "dependency",
+      "core",
+      "feature",
+      "package",
+      "layers",
+      "maintainability"
+    ],
+    "description": "Design around high cohesion and explicit ownership. Start with packages in a small app; promote to Gradle modules when build isolation, ownership or dependency boundaries justify it. App composes features; features use domain/data contracts and core UI; core must never import features. Keep implementations internal, use API dependencies only when exposed, avoid cycles and shared dumping grounds. Record dependencies, check graph, build affected variants."
+  },
+  {
+    "id": "engineering/reuse-first",
+    "path": "skills/engineering/reuse-first/SKILL.md",
+    "keywords": [
+      "reuse",
+      "reusability",
+      "redundancy",
+      "duplicate",
+      "widgets",
+      "helpers",
+      "components",
+      "existing",
+      "code"
+    ],
+    "description": "Before creating a class, composable, resource, helper or service, search existing declarations and callers, inspect public contracts and variants. Prefer existing implementation, then extend with a semantic parameter or small composition, then introduce a new abstraction only if behavior is genuinely shared. Do not merge coincidentally similar business rules. Remove redundant implementation after migrating all callers and tests. Preserve API compatibility and behavior."
+  },
+  {
+    "id": "engineering/safe-refactoring",
+    "path": "skills/engineering/safe-refactoring/SKILL.md",
+    "keywords": [
+      "refactor",
+      "refactoring",
+      "restructure",
+      "cleanup",
+      "migration",
+      "modular",
+      "codebase"
+    ],
+    "description": "Inventory affected interfaces and callers; establish characterization tests and baseline build. Change one concern per commit, preserve behavior, migrate callers in small steps, remove old aliases only after all supported consumers migrate. Separate semantic changes from mechanical cleanup. Keep a rollback path. Never reorganize the entire app for one local request."
+  },
+  {
     "id": "engineering/state-restoration",
     "path": "skills/engineering/state-restoration/SKILL.md",
     "keywords": [

@@ -1,0 +1,14 @@
+{
+  "id": "engineering/safe-refactoring",
+  "path": "skills/engineering/safe-refactoring/SKILL.md",
+  "keywords": [
+    "refactor",
+    "refactoring",
+    "restructure",
+    "cleanup",
+    "migration",
+    "modular",
+    "codebase"
+  ],
+  "description": "Inventory affected interfaces and callers; establish characterization tests and baseline build. Change one concern per commit, preserve behavior, migrate callers in small steps, remove old aliases only after all supported consumers migrate. Separate semantic changes from mechanical cleanup. Keep a rollback path. Never reorganize the entire app for one local request."
+}

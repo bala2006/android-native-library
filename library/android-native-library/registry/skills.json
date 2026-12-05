@@ -108,6 +108,26 @@
     "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
   },
   {
+    "id": "design/centralized-design-system",
+    "path": "skills/design/centralized-design-system/SKILL.md",
+    "keywords": [
+      "central",
+      "color",
+      "tokens",
+      "theme",
+      "palette",
+      "shared",
+      "widgets",
+      "reusable",
+      "composables",
+      "typography",
+      "spacing",
+      "dimensions",
+      "radius"
+    ],
+    "description": "Keep raw app palette, semantic color roles, typography, dimensions and shapes in core design-system; expose theme-aware roles via MaterialTheme or scoped CompositionLocals. Feature screens consume shared buttons, cards, fields, loading/error states, icons and layout primitives. New widget requires existing inventory check. Maintain explicit variants and slots, minimum touch size and 4/6/8 authored dimensions. Local one-off visuals stay local until a shared contract exists. Audit raw literals and verify theme changes."
+  },
+  {
     "id": "design/component-proportions",
     "path": "skills/design/component-proportions/SKILL.md",
     "keywords": [
@@ -338,6 +358,52 @@
       "cancellation"
     ],
     "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
+  },
+  {
+    "id": "engineering/modular-architecture",
+    "path": "skills/engineering/modular-architecture/SKILL.md",
+    "keywords": [
+      "modular",
+      "architecture",
+      "module",
+      "dependency",
+      "core",
+      "feature",
+      "package",
+      "layers",
+      "maintainability"
+    ],
+    "description": "Design around high cohesion and explicit ownership. Start with packages in a small app; promote to Gradle modules when build isolation, ownership or dependency boundaries justify it. App composes features; features use domain/data contracts and core UI; core must never import features. Keep implementations internal, use API dependencies only when exposed, avoid cycles and shared dumping grounds. Record dependencies, check graph, build affected variants."
+  },
+  {
+    "id": "engineering/reuse-first",
+    "path": "skills/engineering/reuse-first/SKILL.md",
+    "keywords": [
+      "reuse",
+      "reusability",
+      "redundancy",
+      "duplicate",
+      "widgets",
+      "helpers",
+      "components",
+      "existing",
+      "code"
+    ],
+    "description": "Before creating a class, composable, resource, helper or service, search existing declarations and callers, inspect public contracts and variants. Prefer existing implementation, then extend with a semantic parameter or small composition, then introduce a new abstraction only if behavior is genuinely shared. Do not merge coincidentally similar business rules. Remove redundant implementation after migrating all callers and tests. Preserve API compatibility and behavior."
+  },
+  {
+    "id": "engineering/safe-refactoring",
+    "path": "skills/engineering/safe-refactoring/SKILL.md",
+    "keywords": [
+      "refactor",
+      "refactoring",
+      "restructure",
+      "cleanup",
+      "migration",
+      "modular",
+      "codebase"
+    ],
+    "description": "Inventory affected interfaces and callers; establish characterization tests and baseline build. Change one concern per commit, preserve behavior, migrate callers in small steps, remove old aliases only after all supported consumers migrate. Separate semantic changes from mechanical cleanup. Keep a rollback path. Never reorganize the entire app for one local request."
   },
   {
     "id": "engineering/state-restoration",
@@ -592,6 +658,78 @@
       "context"
     ],
     "description": "Compare same host/model/tool permissions on identical tasks with fresh sessions and randomized ordering. Record actual tokens only from host telemetry, guide IDs, task count, checks, output quality and elapsed time. Verify fresh specialist contexts with task packet metadata; report missing telemetry. Never equate keyword recall with agent quality."
+  },
+  {
+    "id": "quality/architecture-review",
+    "path": "skills/quality/architecture-review/SKILL.md",
+    "keywords": [
+      "architecture",
+      "review",
+      "maintainability",
+      "code",
+      "health",
+      "coupling",
+      "cohesion",
+      "modular",
+      "reusable",
+      "clean",
+      "code"
+    ],
+    "description": "Review dependency graph, responsibilities, feature-to-core edges, public API surface, repeated widgets/logic, token violations and dead-code candidates. Prioritize findings by risk and evidence; separate observations from safe fixes. Use narrow independent task packets for large audits, not whole repo context. Compare before/after evidence and preserve behavior."
+  },
+  {
+    "id": "quality/dead-code-audit",
+    "path": "skills/quality/dead-code-audit/SKILL.md",
+    "keywords": [
+      "dead",
+      "code",
+      "unused",
+      "unreachable",
+      "orphan",
+      "obsolete",
+      "resource",
+      "imports",
+      "methods",
+      "symbols",
+      "detection",
+      "cleanup"
+    ],
+    "description": "Gather evidence from Android lint across relevant variants, Kotlin IDE or type-resolved Detekt, compiler warnings and references; include manifest, XML, navigation, WorkManager, DI, reflection, serialization, JNI, tests, source sets, public APIs and resource name lookup. Classify candidates as confirmed unused in verified scope, likely, or unknown; a text-search miss or R8 report alone is not proof. Do not delete public or indirect entry points without a contract check. Remove in small batches, rerun builds/tests/lint including minified release paths when relevant."
+  },
+  {
+    "id": "quality/dependency-hygiene",
+    "path": "skills/quality/dependency-hygiene/SKILL.md",
+    "keywords": [
+      "unused",
+      "dependency",
+      "gradle",
+      "version",
+      "catalog",
+      "dependency",
+      "analysis",
+      "r8",
+      "shrink",
+      "library",
+      "redundant"
+    ],
+    "description": "Inspect Gradle dependency graph and variant-specific usage; prefer version catalog for repeated versions, avoid redundant libraries. Use compatible dependency analysis plugin if already configured; advice may miss runtime, resources, annotation processing and generated usage. Verify runtimeOnly, tests, flavors, manifest/DI and packaging. Shrinking with R8 is not source deletion. Check release keep rules and tests before removals."
+  },
+  {
+    "id": "quality/duplicate-code-audit",
+    "path": "skills/quality/duplicate-code-audit/SKILL.md",
+    "keywords": [
+      "duplicate",
+      "redundant",
+      "redundancy",
+      "duplication",
+      "repeated",
+      "logic",
+      "code",
+      "clone",
+      "copy",
+      "paste"
+    ],
+    "description": "Find exact clones, repeated literals and semantic duplication via existing static tools or review. Group by behavior and change reasons, compare edge cases, state ownership and side effects. Use shared primitive or component if common contract exists, not broad flags or one giant utility. Preserve intentional variation, migrate callers, verify output and tests; measure removed copies and avoid unsupported percentage claims."
   },
   {
     "id": "quality/frame-budget",

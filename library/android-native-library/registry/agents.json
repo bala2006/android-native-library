@@ -1,31 +1,35 @@
 [
   {
-    "id": "director",
-    "path": "agents/director.md"
-  },
-  {
-    "id": "design-director",
-    "path": "agents/design-director.md"
-  },
-  {
     "id": "android-engineer",
     "path": "agents/android-engineer.md"
-  },
-  {
-    "id": "experience-designer",
-    "path": "agents/experience-designer.md"
   },
   {
     "id": "character-engineer",
     "path": "agents/character-engineer.md"
   },
   {
-    "id": "motion-designer",
-    "path": "agents/motion-designer.md"
+    "id": "design-director",
+    "path": "agents/design-director.md"
+  },
+  {
+    "id": "director",
+    "path": "agents/director.md"
+  },
+  {
+    "id": "experience-designer",
+    "path": "agents/experience-designer.md"
   },
   {
     "id": "graphics-engineer",
     "path": "agents/graphics-engineer.md"
+  },
+  {
+    "id": "maintainability-engineer",
+    "path": "agents/maintainability-engineer.md"
+  },
+  {
+    "id": "motion-designer",
+    "path": "agents/motion-designer.md"
   },
   {
     "id": "native-engineer",

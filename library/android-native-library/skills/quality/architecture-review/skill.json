@@ -1,0 +1,18 @@
+{
+  "id": "quality/architecture-review",
+  "path": "skills/quality/architecture-review/SKILL.md",
+  "keywords": [
+    "architecture",
+    "review",
+    "maintainability",
+    "code",
+    "health",
+    "coupling",
+    "cohesion",
+    "modular",
+    "reusable",
+    "clean",
+    "code"
+  ],
+  "description": "Review dependency graph, responsibilities, feature-to-core edges, public API surface, repeated widgets/logic, token violations and dead-code candidates. Prioritize findings by risk and evidence; separate observations from safe fixes. Use narrow independent task packets for large audits, not whole repo context. Compare before/after evidence and preserve behavior."
+}

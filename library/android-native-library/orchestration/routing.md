@@ -1,3 +1,5 @@
 # Route before loading
 A direct: isolated edit, no delegation. B focused: one substantial system, at most one specialist if needed. C multi-system: Director defines contracts, dependency DAG and disjoint ownership, launches relevant specialists. D new application: plan in waves; split by independently testable deliverables. Start at the lowest viable mode. Escalate when interfaces overlap.
 Inspect Gradle, manifest, Kotlin/C++ files, existing architecture, minimum SDK, actual window and GPU capabilities. Select a category per decision and query keywords. A query is a candidate filter, not a semantic oracle: read metadata and choose relevant guides. Do not load graphics APIs merely because the app has visual effects. Re-route on changed requirements. Record loaded skill IDs and host token metrics only when actually available.
+
+For code health, dead code, reuse, redundancy or architectural cleanup route to the maintenance workflow. A local cleanup is direct; a feature audit is focused; a whole-app audit is split into bounded read-only areas before any shared refactoring. Do not load all audit skills for every ordinary edit.

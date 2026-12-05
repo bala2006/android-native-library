@@ -1,0 +1,17 @@
+{
+  "id": "quality/duplicate-code-audit",
+  "path": "skills/quality/duplicate-code-audit/SKILL.md",
+  "keywords": [
+    "duplicate",
+    "redundant",
+    "redundancy",
+    "duplication",
+    "repeated",
+    "logic",
+    "code",
+    "clone",
+    "copy",
+    "paste"
+  ],
+  "description": "Find exact clones, repeated literals and semantic duplication via existing static tools or review. Group by behavior and change reasons, compare edge cases, state ownership and side effects. Use shared primitive or component if common contract exists, not broad flags or one giant utility. Preserve intentional variation, migrate callers, verify output and tests; measure removed copies and avoid unsupported percentage claims."
+}

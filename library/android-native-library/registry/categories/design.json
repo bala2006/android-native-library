@@ -24,6 +24,26 @@
     "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
   },
   {
+    "id": "design/centralized-design-system",
+    "path": "skills/design/centralized-design-system/SKILL.md",
+    "keywords": [
+      "central",
+      "color",
+      "tokens",
+      "theme",
+      "palette",
+      "shared",
+      "widgets",
+      "reusable",
+      "composables",
+      "typography",
+      "spacing",
+      "dimensions",
+      "radius"
+    ],
+    "description": "Keep raw app palette, semantic color roles, typography, dimensions and shapes in core design-system; expose theme-aware roles via MaterialTheme or scoped CompositionLocals. Feature screens consume shared buttons, cards, fields, loading/error states, icons and layout primitives. New widget requires existing inventory check. Maintain explicit variants and slots, minimum touch size and 4/6/8 authored dimensions. Local one-off visuals stay local until a shared contract exists. Audit raw literals and verify theme changes."
+  },
+  {
     "id": "design/component-proportions",
     "path": "skills/design/component-proportions/SKILL.md",
     "keywords": [

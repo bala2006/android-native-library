@@ -16,6 +16,14 @@ jobs:
           node-version: 22
       - run: npm run build
       - run: npm test
+      - name: Showcase code health candidate report
+        if: runner.os == 'Linux'
+        run: node library/android-native-library/scripts/audit-codebase.mjs examples/android-showcase/app/src > code-health.json
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: showcase-code-health
+          path: code-health.json
   reference:
     runs-on: ubuntu-latest
     steps:

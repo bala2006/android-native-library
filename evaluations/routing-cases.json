@@ -1,0 +1,74 @@
+[
+  {
+    "query": "responsive layout for narrow phone and large text",
+    "expected": "design/responsive-layout"
+  },
+  {
+    "query": "corner radius nested card concentric",
+    "expected": "design/radius-system"
+  },
+  {
+    "query": "validate design tokens spacing geometry audit",
+    "expected": "design/design-token-audit"
+  },
+  {
+    "query": "contrast wcag palette theme",
+    "expected": "design/contrast-color"
+  },
+  {
+    "query": "foldable hinge tablet list detail",
+    "expected": "design/foldable-panes"
+  },
+  {
+    "query": "onboarding storyboard first action",
+    "expected": "experience/onboarding-storyboard"
+  },
+  {
+    "query": "inverse kinematics joint foot plant",
+    "expected": "characters/inverse-kinematics"
+  },
+  {
+    "query": "serpentine animal anatomy reptile",
+    "expected": "characters/anatomy"
+  },
+  {
+    "query": "particle emitter effects simulation",
+    "expected": "graphics/particles"
+  },
+  {
+    "query": "Vulkan swapchain synchronization",
+    "expected": "graphics/vulkan"
+  },
+  {
+    "query": "OpenGL ES EGL context loss",
+    "expected": "graphics/opengl-es"
+  },
+  {
+    "query": "AGSL RuntimeShader shader effect",
+    "expected": "graphics/agsl"
+  },
+  {
+    "query": "frame budget jank macrobenchmark",
+    "expected": "quality/frame-budget"
+  },
+  {
+    "query": "screenshot regression visual testing",
+    "expected": "quality/screenshot-regression"
+  },
+  {
+    "query": "agent token cost routing benchmark",
+    "expected": "quality/agent-evaluation"
+  },
+  {
+    "query": "process death state restoration savedstate",
+    "expected": "engineering/state-restoration"
+  },
+  {
+    "query": "cpp jni ndk cmake",
+    "expected": "engineering/cpp-ndk-jni"
+  },
+  {
+    "query": "interruptible transition spring reversal",
+    "expected": "motion/interruptible-motion"
+  }
+]

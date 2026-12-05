@@ -44,7 +44,8 @@ private val scheme=lightColorScheme(primary=Color(0xFF366850),secondary=Color(0x
     val phase:()->Float=if(animate){
         val clock=rememberInfiniteTransition(label="scene")
         val angle=clock.animateFloat(0f,(2*PI).toFloat(),infiniteRepeatable(tween(2200,easing=LinearEasing)),label="phase")
-        {angle.value}
+        val readPhase:()->Float={angle.value}
+        readPhase
     }else{{0f}}
     MaterialTheme(colorScheme=scheme){
         Surface(color=scheme.background,modifier=Modifier.fillMaxSize()){

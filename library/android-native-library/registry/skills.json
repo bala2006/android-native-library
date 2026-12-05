@@ -1,0 +1,433 @@
+[
+  {
+    "id": "engineering/kotlin",
+    "path": "skills/engineering/kotlin/SKILL.md",
+    "keywords": [
+      "coroutines",
+      "flow",
+      "state",
+      "cancellation"
+    ],
+    "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
+  },
+  {
+    "id": "engineering/android",
+    "path": "skills/engineering/android/SKILL.md",
+    "keywords": [
+      "lifecycle",
+      "permission",
+      "navigation",
+      "storage",
+      "insets"
+    ],
+    "description": "Choose lifecycle-aware state collection, least-privilege permissions, process-death recovery, edge-to-edge insets and explicit navigation. Test denial, rotation and restoration."
+  },
+  {
+    "id": "engineering/compose",
+    "path": "skills/engineering/compose/SKILL.md",
+    "keywords": [
+      "compose",
+      "recomposition",
+      "layout",
+      "modifier",
+      "canvas"
+    ],
+    "description": "Hoist state; prefer stable immutable models; use constraints and semantics; isolate fast-changing draw state from composition. Test layout and recomposition."
+  },
+  {
+    "id": "engineering/architecture",
+    "path": "skills/engineering/architecture/SKILL.md",
+    "keywords": [
+      "architecture",
+      "repository",
+      "state",
+      "viewmodel",
+      "modular"
+    ],
+    "description": "Use unidirectional events/state, dependency boundaries and clear ownership; choose complexity by scope. Test domain logic without Android runtime."
+  },
+  {
+    "id": "engineering/cpp-ndk-jni",
+    "path": "skills/engineering/cpp-ndk-jni/SKILL.md",
+    "keywords": [
+      "cpp",
+      "c++",
+      "jni",
+      "ndk",
+      "cmake",
+      "native"
+    ],
+    "description": "Use RAII and bounded ownership; check JNI exceptions, references and thread attachment; avoid per-frame JNI calls. Build per ABI and run sanitizer checks."
+  },
+  {
+    "id": "design/spatial-design",
+    "path": "skills/design/spatial-design/SKILL.md",
+    "keywords": [
+      "spacing",
+      "padding",
+      "margin",
+      "rhythm",
+      "gutter"
+    ],
+    "description": "Choose semantic 4/6/8-multiple tokens; group related items with smaller gaps; use larger gaps between sections; avoid blank filler. Verify baseline alignment and content fit."
+  },
+  {
+    "id": "design/dimension-system",
+    "path": "skills/design/dimension-system/SKILL.md",
+    "keywords": [
+      "dimension",
+      "height",
+      "width",
+      "size",
+      "dp",
+      "button"
+    ],
+    "description": "Use 4/6/8 multiples for intentional sizes and minimum heights; flexible measured widths remain continuous. Touch targets at least 48dp. Test text growth."
+  },
+  {
+    "id": "design/radius-system",
+    "path": "skills/design/radius-system/SKILL.md",
+    "keywords": [
+      "radius",
+      "corner",
+      "shape",
+      "geometry",
+      "concentric"
+    ],
+    "description": "Use semantic radius tokens; concentric inner radius=max(0,outer-inset); pill radius derives from bounds. Avoid unrelated radius choices; check actual geometry."
+  },
+  {
+    "id": "design/responsive-layout",
+    "path": "skills/design/responsive-layout/SKILL.md",
+    "keywords": [
+      "responsive",
+      "adaptive",
+      "constraints",
+      "layout",
+      "tablet",
+      "foldable"
+    ],
+    "description": "Measure local available width, not assumed device width; choose columns from minimum content size; reflow row to column for large text; scroll short windows. Respect system insets and hinge."
+  },
+  {
+    "id": "design/responsive-typography",
+    "path": "skills/design/responsive-typography/SKILL.md",
+    "keywords": [
+      "typography",
+      "font",
+      "text",
+      "scale",
+      "sp",
+      "editorial"
+    ],
+    "description": "Define semantic title/body/label roles, serif/sans/mono where appropriate; use sp without double scaling; reflow for translated and 200% text. Avoid fixed text container heights."
+  },
+  {
+    "id": "design/adaptive-navigation",
+    "path": "skills/design/adaptive-navigation/SKILL.md",
+    "keywords": [
+      "navigation",
+      "rail",
+      "bottom",
+      "bar",
+      "panes"
+    ],
+    "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
+  },
+  {
+    "id": "design/adaptive-illustration",
+    "path": "skills/design/adaptive-illustration/SKILL.md",
+    "keywords": [
+      "illustration",
+      "aspect",
+      "ratio",
+      "vector",
+      "resize"
+    ],
+    "description": "Normalize art coordinates, preserve aspect ratio, separate decorative art from semantic controls. Adjust anchors and safe space, not text scale."
+  },
+  {
+    "id": "design/responsive-charts",
+    "path": "skills/design/responsive-charts/SKILL.md",
+    "keywords": [
+      "chart",
+      "data",
+      "visualization",
+      "progress",
+      "ring",
+      "nutrition"
+    ],
+    "description": "Compute cell width from constraints; switch compact labels to stacked mode; clamp decorative size, keep text readable and announce actual values including missing data."
+  },
+  {
+    "id": "design/surface-design",
+    "path": "skills/design/surface-design/SKILL.md",
+    "keywords": [
+      "surface",
+      "shadow",
+      "glass",
+      "blur",
+      "elevation",
+      "border"
+    ],
+    "description": "Use borders for ordinary grouping and elevation only where depth matters. Prefer baked gradients when live backdrop effects offer no benefit; cache stable resources."
+  },
+  {
+    "id": "design/visual-identity",
+    "path": "skills/design/visual-identity/SKILL.md",
+    "keywords": [
+      "visual",
+      "identity",
+      "color",
+      "style",
+      "design",
+      "tokens"
+    ],
+    "description": "Define semantic color, type, spacing and shapes once; choose distinct style by audience; check contrast and consistent light/dark surfaces; don't copy reference branding."
+  },
+  {
+    "id": "experience/onboarding",
+    "path": "skills/experience/onboarding/SKILL.md",
+    "keywords": [
+      "onboarding",
+      "first",
+      "win",
+      "narrative",
+      "walkthrough"
+    ],
+    "description": "Ask only choices that alter experience; use goal -> relevant setup -> interactive preview -> first action when appropriate. Support skip/back and meaningful continuation. Avoid mandatory mascot or fixed step count."
+  },
+  {
+    "id": "experience/personalization",
+    "path": "skills/experience/personalization/SKILL.md",
+    "keywords": [
+      "personalization",
+      "goal",
+      "preference",
+      "profile"
+    ],
+    "description": "Persist meaningful preferences, clear dependent answers after goal change, apply choices to first task; avoid asking twice. Test branch changes and skip."
+  },
+  {
+    "id": "experience/interaction",
+    "path": "skills/experience/interaction/SKILL.md",
+    "keywords": [
+      "interaction",
+      "selection",
+      "feedback",
+      "haptics",
+      "gesture"
+    ],
+    "description": "Provide clear visual and semantic selected states; restrained haptics and interruptible feedback; avoid hidden critical actions; test touch and assistive input."
+  },
+  {
+    "id": "characters/anatomy",
+    "path": "skills/characters/anatomy/SKILL.md",
+    "keywords": [
+      "animal",
+      "bird",
+      "fox",
+      "reptile",
+      "turtle",
+      "cat",
+      "anatomy",
+      "character"
+    ],
+    "description": "Build recognizable silhouettes from normalized primitives and Bezier paths; separate species morphology (avian, biped, quadruped, serpentine, aquatic, arthropod) from style and rig."
+  },
+  {
+    "id": "characters/rigging",
+    "path": "skills/characters/rigging/SKILL.md",
+    "keywords": [
+      "rig",
+      "bone",
+      "joint",
+      "pivot",
+      "inverse",
+      "kinematics"
+    ],
+    "description": "Use parent-before-child transforms, explicit local pivots and constraints; separate geometry from pose; validate cycles and rest pose."
+  },
+  {
+    "id": "characters/locomotion",
+    "path": "skills/characters/locomotion/SKILL.md",
+    "keywords": [
+      "walk",
+      "gait",
+      "fly",
+      "swim",
+      "crawl",
+      "snake",
+      "animation"
+    ],
+    "description": "Choose species-specific gait: alternating legs, wing cycles, segmented traveling wave or fin oscillation. Use phase offsets, root movement and planted-foot constraints; verify loop seams."
+  },
+  {
+    "id": "characters/behavior",
+    "path": "skills/characters/behavior/SKILL.md",
+    "keywords": [
+      "mascot",
+      "behavior",
+      "emotion",
+      "state",
+      "animation"
+    ],
+    "description": "Map app events to idle, curious, select, progress, celebrate; blend or interrupt states cleanly; stop offscreen and offer static reduced-motion pose."
+  },
+  {
+    "id": "motion/choreography",
+    "path": "skills/motion/choreography/SKILL.md",
+    "keywords": [
+      "motion",
+      "animation",
+      "transition",
+      "reveal",
+      "sequence"
+    ],
+    "description": "Use purposeful anticipation, response, settling and stagger; use short, interruptible transitions; preserve focus and avoid unnecessary waiting."
+  },
+  {
+    "id": "motion/physics",
+    "path": "skills/motion/physics/SKILL.md",
+    "keywords": [
+      "spring",
+      "damping",
+      "inertia",
+      "squash",
+      "stretch"
+    ],
+    "description": "Use time-based damped oscillator, exponential decay and bounded deformation. Separate simulation from rendering; reduced-motion jumps to meaningful final state."
+  },
+  {
+    "id": "motion/gestures",
+    "path": "skills/motion/gestures/SKILL.md",
+    "keywords": [
+      "gesture",
+      "drag",
+      "velocity",
+      "scroll"
+    ],
+    "description": "Track velocity using timestamps; arbitrate gestures; preserve logical state after cancellation; ensure equivalent accessible action."
+  },
+  {
+    "id": "graphics/vector-geometry",
+    "path": "skills/graphics/vector-geometry/SKILL.md",
+    "keywords": [
+      "vector",
+      "bezier",
+      "path",
+      "boolean",
+      "geometry",
+      "canvas"
+    ],
+    "description": "Normalize paths; compose via transforms and Boolean operations; cache static paths and gradients; check aspect and clipping."
+  },
+  {
+    "id": "graphics/procedural-art",
+    "path": "skills/graphics/procedural-art/SKILL.md",
+    "keywords": [
+      "procedural",
+      "art",
+      "texture",
+      "paper",
+      "watercolor",
+      "noise"
+    ],
+    "description": "Generate original shapes, seeded noise and palettes; separate geometry and style; reuse static layers; avoid costly per-frame allocation."
+  },
+  {
+    "id": "graphics/agsl",
+    "path": "skills/graphics/agsl/SKILL.md",
+    "keywords": [
+      "agsl",
+      "shader",
+      "runtimeShader",
+      "renderEffect"
+    ],
+    "description": "Check Android 13/API 33 availability; compile shader, bind resolution/time uniforms and handle color space; provide Canvas fallback."
+  },
+  {
+    "id": "graphics/opengl-es",
+    "path": "skills/graphics/opengl-es/SKILL.md",
+    "keywords": [
+      "opengl",
+      "es",
+      "egl",
+      "glsl",
+      "gpu",
+      "renderer"
+    ],
+    "description": "Choose required GLES version; manage context loss, shader compile/link logs, buffers, textures and lifecycle; render on owning thread."
+  },
+  {
+    "id": "graphics/vulkan",
+    "path": "skills/graphics/vulkan/SKILL.md",
+    "keywords": [
+      "vulkan",
+      "spir-v",
+      "gpu",
+      "compute",
+      "swapchain"
+    ],
+    "description": "Use only when measured needs justify it. Probe features; validate synchronization, swapchain recreation, memory lifetime and fallback; run validation layers."
+  },
+  {
+    "id": "graphics/particles",
+    "path": "skills/graphics/particles/SKILL.md",
+    "keywords": [
+      "particle",
+      "emitter",
+      "effects",
+      "simulation"
+    ],
+    "description": "Use deterministic seeded emission, bounded particle pool, dt clamp, batched draws and reduced-motion limits."
+  },
+  {
+    "id": "quality/accessibility",
+    "path": "skills/quality/accessibility/SKILL.md",
+    "keywords": [
+      "accessibility",
+      "talkback",
+      "contrast",
+      "touch",
+      "font"
+    ],
+    "description": "Use semantics, meaningful labels, focus order, 48dp targets, contrast and non-color signals. Test large text and reduced motion."
+  },
+  {
+    "id": "quality/performance",
+    "path": "skills/quality/performance/SKILL.md",
+    "keywords": [
+      "performance",
+      "profiling",
+      "frame",
+      "jank",
+      "battery",
+      "memory"
+    ],
+    "description": "Measure on named device, report p50/p95 frame time, allocation and startup; cache static paths and isolate draw invalidation. Avoid claims without measurement."
+  },
+  {
+    "id": "quality/visual-review",
+    "path": "skills/quality/visual-review/SKILL.md",
+    "keywords": [
+      "screenshot",
+      "visual",
+      "test",
+      "responsive",
+      "quality"
+    ],
+    "description": "Render and inspect representative screens at varied widths, font scales, locales and insets. Reject clipping, overlaps, unreadable data, inconsistent geometry."
+  },
+  {
+    "id": "quality/security",
+    "path": "skills/quality/security/SKILL.md",
+    "keywords": [
+      "security",
+      "privacy",
+      "storage",
+      "permission"
+    ],
+    "description": "Minimize permissions and collected data, protect secrets, avoid logging sensitive values, validate input and network errors."
+  }
+]

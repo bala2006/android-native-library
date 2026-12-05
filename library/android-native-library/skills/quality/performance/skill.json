@@ -1,0 +1,13 @@
+{
+  "id": "quality/performance",
+  "path": "skills/quality/performance/SKILL.md",
+  "keywords": [
+    "performance",
+    "profiling",
+    "frame",
+    "jank",
+    "battery",
+    "memory"
+  ],
+  "description": "Measure on named device, report p50/p95 frame time, allocation and startup; cache static paths and isolate draw invalidation. Avoid claims without measurement."
+}

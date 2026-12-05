@@ -1,0 +1,6 @@
+---
+name: android-native-library
+description: Native Android applications, Kotlin, Jetpack Compose, Android Views, responsive UI, design systems, onboarding, procedural illustrations and characters, motion, AGSL, Android NDK, C++, OpenGL ES and Vulkan. Use for building, debugging, designing or testing native Android apps. Not for unrelated web, backend or game-only work.
+---
+# Android Native Library
+Locate this file's directory; all registry paths resolve relative to it, not the target project. Inspect project build files, SDK levels, UI framework, conventions and device constraints first. Read orchestration/routing.md; select direct, focused, multi-system or full-app mode. Read registry/index.json and only relevant category indexes; optionally run node scripts/query.mjs "task keywords". Open the smallest guide set needed for the current decision. Look up reference code in registry/modules.json. Never load all guides or agents. Read orchestration/delegation.md for multi-system tasks; use fresh independent host subagents when supported, otherwise sequential roles with honest isolation status. Read contracts/design.md for intentional UI geometry. Verify actual commands and rendered output using orchestration/verification.md. Do not claim checks you did not perform. Recover only relevant contract and task results after context compaction.

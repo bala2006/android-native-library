@@ -1,0 +1,13 @@
+{
+  "id": "graphics/vector-geometry",
+  "path": "skills/graphics/vector-geometry/SKILL.md",
+  "keywords": [
+    "vector",
+    "bezier",
+    "path",
+    "boolean",
+    "geometry",
+    "canvas"
+  ],
+  "description": "Normalize paths; compose via transforms and Boolean operations; cache static paths and gradients; check aspect and clipping."
+}

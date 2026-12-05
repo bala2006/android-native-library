@@ -1,0 +1,13 @@
+{
+  "id": "design/responsive-layout",
+  "path": "skills/design/responsive-layout/SKILL.md",
+  "keywords": [
+    "responsive",
+    "adaptive",
+    "constraints",
+    "layout",
+    "tablet",
+    "foldable"
+  ],
+  "description": "Measure local available width, not assumed device width; choose columns from minimum content size; reflow row to column for large text; scroll short windows. Respect system insets and hinge."
+}

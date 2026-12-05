@@ -1,0 +1,11 @@
+{
+  "id": "graphics/agsl",
+  "path": "skills/graphics/agsl/SKILL.md",
+  "keywords": [
+    "agsl",
+    "shader",
+    "runtimeShader",
+    "renderEffect"
+  ],
+  "description": "Check Android 13/API 33 availability; compile shader, bind resolution/time uniforms and handle color space; provide Canvas fallback."
+}

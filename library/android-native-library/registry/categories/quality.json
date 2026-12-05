@@ -1,0 +1,50 @@
+[
+  {
+    "id": "quality/accessibility",
+    "path": "skills/quality/accessibility/SKILL.md",
+    "keywords": [
+      "accessibility",
+      "talkback",
+      "contrast",
+      "touch",
+      "font"
+    ],
+    "description": "Use semantics, meaningful labels, focus order, 48dp targets, contrast and non-color signals. Test large text and reduced motion."
+  },
+  {
+    "id": "quality/performance",
+    "path": "skills/quality/performance/SKILL.md",
+    "keywords": [
+      "performance",
+      "profiling",
+      "frame",
+      "jank",
+      "battery",
+      "memory"
+    ],
+    "description": "Measure on named device, report p50/p95 frame time, allocation and startup; cache static paths and isolate draw invalidation. Avoid claims without measurement."
+  },
+  {
+    "id": "quality/visual-review",
+    "path": "skills/quality/visual-review/SKILL.md",
+    "keywords": [
+      "screenshot",
+      "visual",
+      "test",
+      "responsive",
+      "quality"
+    ],
+    "description": "Render and inspect representative screens at varied widths, font scales, locales and insets. Reject clipping, overlaps, unreadable data, inconsistent geometry."
+  },
+  {
+    "id": "quality/security",
+    "path": "skills/quality/security/SKILL.md",
+    "keywords": [
+      "security",
+      "privacy",
+      "storage",
+      "permission"
+    ],
+    "description": "Minimize permissions and collected data, protect secrets, avoid logging sensitive values, validate input and network errors."
+  }
+]

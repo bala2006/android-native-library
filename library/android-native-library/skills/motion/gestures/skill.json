@@ -1,0 +1,11 @@
+{
+  "id": "motion/gestures",
+  "path": "skills/motion/gestures/SKILL.md",
+  "keywords": [
+    "gesture",
+    "drag",
+    "velocity",
+    "scroll"
+  ],
+  "description": "Track velocity using timestamps; arbitrate gestures; preserve logical state after cancellation; ensure equivalent accessible action."
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "characters/anatomy",
+    "path": "skills/characters/anatomy/SKILL.md",
+    "keywords": [
+      "animal",
+      "bird",
+      "fox",
+      "reptile",
+      "turtle",
+      "cat",
+      "anatomy",
+      "character"
+    ],
+    "description": "Build recognizable silhouettes from normalized primitives and Bezier paths; separate species morphology (avian, biped, quadruped, serpentine, aquatic, arthropod) from style and rig."
+  },
+  {
+    "id": "characters/rigging",
+    "path": "skills/characters/rigging/SKILL.md",
+    "keywords": [
+      "rig",
+      "bone",
+      "joint",
+      "pivot",
+      "inverse",
+      "kinematics"
+    ],
+    "description": "Use parent-before-child transforms, explicit local pivots and constraints; separate geometry from pose; validate cycles and rest pose."
+  },
+  {
+    "id": "characters/locomotion",
+    "path": "skills/characters/locomotion/SKILL.md",
+    "keywords": [
+      "walk",
+      "gait",
+      "fly",
+      "swim",
+      "crawl",
+      "snake",
+      "animation"
+    ],
+    "description": "Choose species-specific gait: alternating legs, wing cycles, segmented traveling wave or fin oscillation. Use phase offsets, root movement and planted-foot constraints; verify loop seams."
+  },
+  {
+    "id": "characters/behavior",
+    "path": "skills/characters/behavior/SKILL.md",
+    "keywords": [
+      "mascot",
+      "behavior",
+      "emotion",
+      "state",
+      "animation"
+    ],
+    "description": "Map app events to idle, curious, select, progress, celebrate; blend or interrupt states cleanly; stop offscreen and offer static reduced-motion pose."
+  }
+]

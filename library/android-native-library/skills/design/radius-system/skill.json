@@ -1,0 +1,12 @@
+{
+  "id": "design/radius-system",
+  "path": "skills/design/radius-system/SKILL.md",
+  "keywords": [
+    "radius",
+    "corner",
+    "shape",
+    "geometry",
+    "concentric"
+  ],
+  "description": "Use semantic radius tokens; concentric inner radius=max(0,outer-inset); pill radius derives from bounds. Avoid unrelated radius choices; check actual geometry."
+}

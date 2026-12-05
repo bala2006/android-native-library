@@ -1,0 +1,6 @@
+{
+  "codex": ".agents/skills",
+  "claude-code": ".claude/skills",
+  "kiro": ".kiro/skills",
+  "generic": "skills"
+}

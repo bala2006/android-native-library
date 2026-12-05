@@ -1,0 +1,6 @@
+distributions/
+*.jar
+/build/
+.gradle/
+local.properties
+*.class

@@ -1,0 +1,11 @@
+{
+  "id": "engineering/kotlin",
+  "path": "skills/engineering/kotlin/SKILL.md",
+  "keywords": [
+    "coroutines",
+    "flow",
+    "state",
+    "cancellation"
+  ],
+  "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
+}

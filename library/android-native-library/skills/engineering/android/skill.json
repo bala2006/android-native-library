@@ -1,0 +1,12 @@
+{
+  "id": "engineering/android",
+  "path": "skills/engineering/android/SKILL.md",
+  "keywords": [
+    "lifecycle",
+    "permission",
+    "navigation",
+    "storage",
+    "insets"
+  ],
+  "description": "Choose lifecycle-aware state collection, least-privilege permissions, process-death recovery, edge-to-edge insets and explicit navigation. Test denial, rotation and restoration."
+}

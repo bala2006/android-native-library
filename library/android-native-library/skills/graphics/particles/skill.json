@@ -1,0 +1,11 @@
+{
+  "id": "graphics/particles",
+  "path": "skills/graphics/particles/SKILL.md",
+  "keywords": [
+    "particle",
+    "emitter",
+    "effects",
+    "simulation"
+  ],
+  "description": "Use deterministic seeded emission, bounded particle pool, dt clamp, batched draws and reduced-motion limits."
+}

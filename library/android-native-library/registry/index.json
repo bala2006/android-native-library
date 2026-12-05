@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "id": "engineering",
+      "path": "registry/categories/engineering.json"
+    },
+    {
+      "id": "design",
+      "path": "registry/categories/design.json"
+    },
+    {
+      "id": "experience",
+      "path": "registry/categories/experience.json"
+    },
+    {
+      "id": "characters",
+      "path": "registry/categories/characters.json"
+    },
+    {
+      "id": "motion",
+      "path": "registry/categories/motion.json"
+    },
+    {
+      "id": "graphics",
+      "path": "registry/categories/graphics.json"
+    },
+    {
+      "id": "quality",
+      "path": "registry/categories/quality.json"
+    }
+  ]
+}

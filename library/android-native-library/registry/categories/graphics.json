@@ -1,0 +1,75 @@
+[
+  {
+    "id": "graphics/vector-geometry",
+    "path": "skills/graphics/vector-geometry/SKILL.md",
+    "keywords": [
+      "vector",
+      "bezier",
+      "path",
+      "boolean",
+      "geometry",
+      "canvas"
+    ],
+    "description": "Normalize paths; compose via transforms and Boolean operations; cache static paths and gradients; check aspect and clipping."
+  },
+  {
+    "id": "graphics/procedural-art",
+    "path": "skills/graphics/procedural-art/SKILL.md",
+    "keywords": [
+      "procedural",
+      "art",
+      "texture",
+      "paper",
+      "watercolor",
+      "noise"
+    ],
+    "description": "Generate original shapes, seeded noise and palettes; separate geometry and style; reuse static layers; avoid costly per-frame allocation."
+  },
+  {
+    "id": "graphics/agsl",
+    "path": "skills/graphics/agsl/SKILL.md",
+    "keywords": [
+      "agsl",
+      "shader",
+      "runtimeShader",
+      "renderEffect"
+    ],
+    "description": "Check Android 13/API 33 availability; compile shader, bind resolution/time uniforms and handle color space; provide Canvas fallback."
+  },
+  {
+    "id": "graphics/opengl-es",
+    "path": "skills/graphics/opengl-es/SKILL.md",
+    "keywords": [
+      "opengl",
+      "es",
+      "egl",
+      "glsl",
+      "gpu",
+      "renderer"
+    ],
+    "description": "Choose required GLES version; manage context loss, shader compile/link logs, buffers, textures and lifecycle; render on owning thread."
+  },
+  {
+    "id": "graphics/vulkan",
+    "path": "skills/graphics/vulkan/SKILL.md",
+    "keywords": [
+      "vulkan",
+      "spir-v",
+      "gpu",
+      "compute",
+      "swapchain"
+    ],
+    "description": "Use only when measured needs justify it. Probe features; validate synchronization, swapchain recreation, memory lifetime and fallback; run validation layers."
+  },
+  {
+    "id": "graphics/particles",
+    "path": "skills/graphics/particles/SKILL.md",
+    "keywords": [
+      "particle",
+      "emitter",
+      "effects",
+      "simulation"
+    ],
+    "description": "Use deterministic seeded emission, bounded particle pool, dt clamp, batched draws and reduced-motion limits."
+  }
+]

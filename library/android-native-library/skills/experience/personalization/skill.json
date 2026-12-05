@@ -1,0 +1,11 @@
+{
+  "id": "experience/personalization",
+  "path": "skills/experience/personalization/SKILL.md",
+  "keywords": [
+    "personalization",
+    "goal",
+    "preference",
+    "profile"
+  ],
+  "description": "Persist meaningful preferences, clear dependent answers after goal change, apply choices to first task; avoid asking twice. Test branch changes and skip."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "engineering/cpp-ndk-jni",
+  "path": "skills/engineering/cpp-ndk-jni/SKILL.md",
+  "keywords": [
+    "cpp",
+    "c++",
+    "jni",
+    "ndk",
+    "cmake",
+    "native"
+  ],
+  "description": "Use RAII and bounded ownership; check JNI exceptions, references and thread attachment; avoid per-frame JNI calls. Build per ABI and run sanitizer checks."
+}

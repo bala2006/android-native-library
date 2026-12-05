@@ -1,0 +1,37 @@
+[
+  {
+    "id": "experience/onboarding",
+    "path": "skills/experience/onboarding/SKILL.md",
+    "keywords": [
+      "onboarding",
+      "first",
+      "win",
+      "narrative",
+      "walkthrough"
+    ],
+    "description": "Ask only choices that alter experience; use goal -> relevant setup -> interactive preview -> first action when appropriate. Support skip/back and meaningful continuation. Avoid mandatory mascot or fixed step count."
+  },
+  {
+    "id": "experience/personalization",
+    "path": "skills/experience/personalization/SKILL.md",
+    "keywords": [
+      "personalization",
+      "goal",
+      "preference",
+      "profile"
+    ],
+    "description": "Persist meaningful preferences, clear dependent answers after goal change, apply choices to first task; avoid asking twice. Test branch changes and skip."
+  },
+  {
+    "id": "experience/interaction",
+    "path": "skills/experience/interaction/SKILL.md",
+    "keywords": [
+      "interaction",
+      "selection",
+      "feedback",
+      "haptics",
+      "gesture"
+    ],
+    "description": "Provide clear visual and semantic selected states; restrained haptics and interruptible feedback; avoid hidden critical actions; test touch and assistive input."
+  }
+]

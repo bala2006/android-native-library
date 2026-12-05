@@ -1,0 +1,128 @@
+[
+  {
+    "id": "design/spatial-design",
+    "path": "skills/design/spatial-design/SKILL.md",
+    "keywords": [
+      "spacing",
+      "padding",
+      "margin",
+      "rhythm",
+      "gutter"
+    ],
+    "description": "Choose semantic 4/6/8-multiple tokens; group related items with smaller gaps; use larger gaps between sections; avoid blank filler. Verify baseline alignment and content fit."
+  },
+  {
+    "id": "design/dimension-system",
+    "path": "skills/design/dimension-system/SKILL.md",
+    "keywords": [
+      "dimension",
+      "height",
+      "width",
+      "size",
+      "dp",
+      "button"
+    ],
+    "description": "Use 4/6/8 multiples for intentional sizes and minimum heights; flexible measured widths remain continuous. Touch targets at least 48dp. Test text growth."
+  },
+  {
+    "id": "design/radius-system",
+    "path": "skills/design/radius-system/SKILL.md",
+    "keywords": [
+      "radius",
+      "corner",
+      "shape",
+      "geometry",
+      "concentric"
+    ],
+    "description": "Use semantic radius tokens; concentric inner radius=max(0,outer-inset); pill radius derives from bounds. Avoid unrelated radius choices; check actual geometry."
+  },
+  {
+    "id": "design/responsive-layout",
+    "path": "skills/design/responsive-layout/SKILL.md",
+    "keywords": [
+      "responsive",
+      "adaptive",
+      "constraints",
+      "layout",
+      "tablet",
+      "foldable"
+    ],
+    "description": "Measure local available width, not assumed device width; choose columns from minimum content size; reflow row to column for large text; scroll short windows. Respect system insets and hinge."
+  },
+  {
+    "id": "design/responsive-typography",
+    "path": "skills/design/responsive-typography/SKILL.md",
+    "keywords": [
+      "typography",
+      "font",
+      "text",
+      "scale",
+      "sp",
+      "editorial"
+    ],
+    "description": "Define semantic title/body/label roles, serif/sans/mono where appropriate; use sp without double scaling; reflow for translated and 200% text. Avoid fixed text container heights."
+  },
+  {
+    "id": "design/adaptive-navigation",
+    "path": "skills/design/adaptive-navigation/SKILL.md",
+    "keywords": [
+      "navigation",
+      "rail",
+      "bottom",
+      "bar",
+      "panes"
+    ],
+    "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
+  },
+  {
+    "id": "design/adaptive-illustration",
+    "path": "skills/design/adaptive-illustration/SKILL.md",
+    "keywords": [
+      "illustration",
+      "aspect",
+      "ratio",
+      "vector",
+      "resize"
+    ],
+    "description": "Normalize art coordinates, preserve aspect ratio, separate decorative art from semantic controls. Adjust anchors and safe space, not text scale."
+  },
+  {
+    "id": "design/responsive-charts",
+    "path": "skills/design/responsive-charts/SKILL.md",
+    "keywords": [
+      "chart",
+      "data",
+      "visualization",
+      "progress",
+      "ring",
+      "nutrition"
+    ],
+    "description": "Compute cell width from constraints; switch compact labels to stacked mode; clamp decorative size, keep text readable and announce actual values including missing data."
+  },
+  {
+    "id": "design/surface-design",
+    "path": "skills/design/surface-design/SKILL.md",
+    "keywords": [
+      "surface",
+      "shadow",
+      "glass",
+      "blur",
+      "elevation",
+      "border"
+    ],
+    "description": "Use borders for ordinary grouping and elevation only where depth matters. Prefer baked gradients when live backdrop effects offer no benefit; cache stable resources."
+  },
+  {
+    "id": "design/visual-identity",
+    "path": "skills/design/visual-identity/SKILL.md",
+    "keywords": [
+      "visual",
+      "identity",
+      "color",
+      "style",
+      "design",
+      "tokens"
+    ],
+    "description": "Define semantic color, type, spacing and shapes once; choose distinct style by audience; check contrast and consistent light/dark surfaces; don't copy reference branding."
+  }
+]

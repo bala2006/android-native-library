@@ -1,0 +1,12 @@
+{
+  "id": "design/adaptive-navigation",
+  "path": "skills/design/adaptive-navigation/SKILL.md",
+  "keywords": [
+    "navigation",
+    "rail",
+    "bottom",
+    "bar",
+    "panes"
+  ],
+  "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
+}

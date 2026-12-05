@@ -1,0 +1,13 @@
+{
+  "id": "graphics/opengl-es",
+  "path": "skills/graphics/opengl-es/SKILL.md",
+  "keywords": [
+    "opengl",
+    "es",
+    "egl",
+    "glsl",
+    "gpu",
+    "renderer"
+  ],
+  "description": "Choose required GLES version; manage context loss, shader compile/link logs, buffers, textures and lifecycle; render on owning thread."
+}

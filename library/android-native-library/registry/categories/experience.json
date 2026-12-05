@@ -1,5 +1,17 @@
 [
   {
+    "id": "experience/interaction",
+    "path": "skills/experience/interaction/SKILL.md",
+    "keywords": [
+      "interaction",
+      "selection",
+      "feedback",
+      "haptics",
+      "gesture"
+    ],
+    "description": "Provide clear visual and semantic selected states; restrained haptics and interruptible feedback; avoid hidden critical actions; test touch and assistive input."
+  },
+  {
     "id": "experience/onboarding",
     "path": "skills/experience/onboarding/SKILL.md",
     "keywords": [
@@ -12,6 +24,19 @@
     "description": "Ask only choices that alter experience; use goal -> relevant setup -> interactive preview -> first action when appropriate. Support skip/back and meaningful continuation. Avoid mandatory mascot or fixed step count."
   },
   {
+    "id": "experience/onboarding-storyboard",
+    "path": "skills/experience/onboarding-storyboard/SKILL.md",
+    "keywords": [
+      "onboarding",
+      "storyboard",
+      "mascot",
+      "tutorial",
+      "first",
+      "action"
+    ],
+    "description": "Choose strategy by time-to-value and uncertainty: direct first action for simple utilities, guided goal/setup/preview for complex products, narrative only when meaningful. Create a storyboard of goal, action, feedback, state and exit for each beat; remove decorative steps with no user value. Support skip, back, restart, process death and reduced motion; persist only necessary answers."
+  },
+  {
     "id": "experience/personalization",
     "path": "skills/experience/personalization/SKILL.md",
     "keywords": [
@@ -21,17 +46,5 @@
       "profile"
     ],
     "description": "Persist meaningful preferences, clear dependent answers after goal change, apply choices to first task; avoid asking twice. Test branch changes and skip."
-  },
-  {
-    "id": "experience/interaction",
-    "path": "skills/experience/interaction/SKILL.md",
-    "keywords": [
-      "interaction",
-      "selection",
-      "feedback",
-      "haptics",
-      "gesture"
-    ],
-    "description": "Provide clear visual and semantic selected states; restrained haptics and interruptible feedback; avoid hidden critical actions; test touch and assistive input."
   }
 ]

@@ -1,0 +1,20 @@
+{
+  "spacing": {
+    "micro": 4,
+    "small": 8,
+    "medium": 16,
+    "large": 24,
+    "section": 32
+  },
+  "radius": {
+    "small": 8,
+    "control": 16,
+    "card": 20,
+    "hero": 28
+  },
+  "dimensions": {
+    "minimumTouchTarget": 48,
+    "primaryMinHeight": 56,
+    "screenGutter": 24
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "engineering/state-restoration",
+  "path": "skills/engineering/state-restoration/SKILL.md",
+  "keywords": [
+    "android",
+    "savedstate",
+    "process",
+    "death",
+    "viewmodel",
+    "navigation",
+    "persistence"
+  ],
+  "description": "Keep durable state in repository/storage and transient UI state in rememberSaveable or SavedStateHandle when suitable. Never store large images in bundles. Restore onboarding step and validated answers; avoid duplicate side effects after recreation. Test process death, back stack and configuration changes."
+}

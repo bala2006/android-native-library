@@ -1,0 +1,15 @@
+{
+  "id": "design/component-proportions",
+  "path": "skills/design/component-proportions/SKILL.md",
+  "keywords": [
+    "component",
+    "proportions",
+    "layout",
+    "size",
+    "card",
+    "button",
+    "icon",
+    "radius"
+  ],
+  "description": "Use semantic dimension roles rather than global scaling. Start at 48dp interactive area, 52/56dp control min height, 16/20/24dp padding, 16/20/24dp card radius. Use concentric inner radii only for aligned nested geometry. Maintain touch area when visible glyph is smaller. At large text allow height to grow. Verify 320dp and 200% text without clipping."
+}

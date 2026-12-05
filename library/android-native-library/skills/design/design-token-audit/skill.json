@@ -1,0 +1,14 @@
+{
+  "id": "design/design-token-audit",
+  "path": "skills/design/design-token-audit/SKILL.md",
+  "keywords": [
+    "design",
+    "tokens",
+    "spacing",
+    "radius",
+    "lint",
+    "audit",
+    "geometry"
+  ],
+  "description": "Define per-project semantic tokens and use them consistently. Every intentional constant dp size uses a 4/6/8 multiple; allow zero, measured constraints, system insets, proportional geometry, optical stroke and accessibility exceptions with reasons. Static checks are advisory when source expressions cannot be resolved; do not rewrite framework measurements. Review raw constants, aliases and repeated magic values."
+}

@@ -1,2 +1,2 @@
-import {readFileSync} from 'node:fs';
-const words=(process.argv.slice(2).join(' ').toLowerCase().match(/[a-z0-9+]+/g)||[]);const list=JSON.parse(readFileSync(new URL('../registry/skills.json',import.meta.url),'utf8'));const ranked=list.map(s=>({...s,score:words.filter(w=>s.keywords.includes(w)||s.id.split(/[/ -]/).includes(w)).length})).filter(s=>s.score>0).sort((a,b)=>b.score-a.score||a.id.localeCompare(b.id));console.log(JSON.stringify(ranked.slice(0,8).map(({id,path,score})=>({id,path,score})),null,2));
+import {route} from './route.mjs';
+console.log(JSON.stringify(route(process.argv.slice(2).join(' ')),null,2));

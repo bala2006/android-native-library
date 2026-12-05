@@ -1,16 +1,5 @@
 [
   {
-    "id": "engineering/kotlin",
-    "path": "skills/engineering/kotlin/SKILL.md",
-    "keywords": [
-      "coroutines",
-      "flow",
-      "state",
-      "cancellation"
-    ],
-    "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
-  },
-  {
     "id": "engineering/android",
     "path": "skills/engineering/android/SKILL.md",
     "keywords": [
@@ -21,18 +10,6 @@
       "insets"
     ],
     "description": "Choose lifecycle-aware state collection, least-privilege permissions, process-death recovery, edge-to-edge insets and explicit navigation. Test denial, rotation and restoration."
-  },
-  {
-    "id": "engineering/compose",
-    "path": "skills/engineering/compose/SKILL.md",
-    "keywords": [
-      "compose",
-      "recomposition",
-      "layout",
-      "modifier",
-      "canvas"
-    ],
-    "description": "Hoist state; prefer stable immutable models; use constraints and semantics; isolate fast-changing draw state from composition. Test layout and recomposition."
   },
   {
     "id": "engineering/architecture",
@@ -47,6 +24,18 @@
     "description": "Use unidirectional events/state, dependency boundaries and clear ownership; choose complexity by scope. Test domain logic without Android runtime."
   },
   {
+    "id": "engineering/compose",
+    "path": "skills/engineering/compose/SKILL.md",
+    "keywords": [
+      "compose",
+      "recomposition",
+      "layout",
+      "modifier",
+      "canvas"
+    ],
+    "description": "Hoist state; prefer stable immutable models; use constraints and semantics; isolate fast-changing draw state from composition. Test layout and recomposition."
+  },
+  {
     "id": "engineering/cpp-ndk-jni",
     "path": "skills/engineering/cpp-ndk-jni/SKILL.md",
     "keywords": [
@@ -58,5 +47,30 @@
       "native"
     ],
     "description": "Use RAII and bounded ownership; check JNI exceptions, references and thread attachment; avoid per-frame JNI calls. Build per ABI and run sanitizer checks."
+  },
+  {
+    "id": "engineering/kotlin",
+    "path": "skills/engineering/kotlin/SKILL.md",
+    "keywords": [
+      "coroutines",
+      "flow",
+      "state",
+      "cancellation"
+    ],
+    "description": "Use structured concurrency; expose immutable state, cancel work with lifecycle; avoid blocking main. Test cancellation and failure paths."
+  },
+  {
+    "id": "engineering/state-restoration",
+    "path": "skills/engineering/state-restoration/SKILL.md",
+    "keywords": [
+      "android",
+      "savedstate",
+      "process",
+      "death",
+      "viewmodel",
+      "navigation",
+      "persistence"
+    ],
+    "description": "Keep durable state in repository/storage and transient UI state in rememberSaveable or SavedStateHandle when suitable. Never store large images in bundles. Restore onboarding step and validated answers; avoid duplicate side effects after recreation. Test process death, back stack and configuration changes."
   }
 ]

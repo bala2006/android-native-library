@@ -1,0 +1,15 @@
+{
+  "id": "characters/inverse-kinematics",
+  "path": "skills/characters/inverse-kinematics/SKILL.md",
+  "keywords": [
+    "inverse",
+    "kinematics",
+    "ik",
+    "limb",
+    "foot",
+    "plant",
+    "joint",
+    "character"
+  ],
+  "description": "Use analytic two-bone IK for simple legs: clamp target to reachable annulus, derive elbow by cosine rule and choose bend sign. Handle zero distance with stable fallback direction. For multi-leg locomotion separate stance/swing and lock contact points; avoid sliding and singular jumps. Validate lengths, reachability and bend continuity."
+}

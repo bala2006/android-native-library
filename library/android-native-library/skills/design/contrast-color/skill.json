@@ -1,0 +1,13 @@
+{
+  "id": "design/contrast-color",
+  "path": "skills/design/contrast-color/SKILL.md",
+  "keywords": [
+    "color",
+    "contrast",
+    "wcag",
+    "palette",
+    "theme",
+    "accessibility"
+  ],
+  "description": "Measure linearized sRGB relative luminance and composite translucent surfaces on the actual backing color before contrast checks. Target 4.5:1 for ordinary text, 3:1 for qualifying large text and meaningful nontext UI. Keep semantic roles rather than a universal palette; test both supported themes, disabled states and status indicators. Never use hue alone."
+}

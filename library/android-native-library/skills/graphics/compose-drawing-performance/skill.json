@@ -1,0 +1,14 @@
+{
+  "id": "graphics/compose-drawing-performance",
+  "path": "skills/graphics/compose-drawing-performance/SKILL.md",
+  "keywords": [
+    "compose",
+    "drawWithCache",
+    "graphicsLayer",
+    "path",
+    "shader",
+    "allocations",
+    "performance"
+  ],
+  "description": "Cache stable paths/brushes per size and theme with drawWithCache; read rapidly changing state inside draw or graphicsLayer lambda when appropriate. Layout-affecting changes still need layout. Separate static and animated layers. Avoid creating paths or collections per frame; stop clocks while invisible. Profile release builds before claiming gain."
+}

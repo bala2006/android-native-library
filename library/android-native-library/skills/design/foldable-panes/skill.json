@@ -1,0 +1,14 @@
+{
+  "id": "design/foldable-panes",
+  "path": "skills/design/foldable-panes/SKILL.md",
+  "keywords": [
+    "foldable",
+    "hinge",
+    "tablet",
+    "list",
+    "detail",
+    "navigation",
+    "rail"
+  ],
+  "description": "Classify app window, not device identity. Select list-detail, supporting pane or single content pane based on available width and hinge posture. Use Material adaptive APIs appropriate to installed version. Retain selection and navigation state across folding and resize. Avoid placing essential controls across occluding hinges. Test split-screen and landscape."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "experience/onboarding-storyboard",
+  "path": "skills/experience/onboarding-storyboard/SKILL.md",
+  "keywords": [
+    "onboarding",
+    "storyboard",
+    "mascot",
+    "tutorial",
+    "first",
+    "action"
+  ],
+  "description": "Choose strategy by time-to-value and uncertainty: direct first action for simple utilities, guided goal/setup/preview for complex products, narrative only when meaningful. Create a storyboard of goal, action, feedback, state and exit for each beat; remove decorative steps with no user value. Support skip, back, restart, process death and reduced motion; persist only necessary answers."
+}

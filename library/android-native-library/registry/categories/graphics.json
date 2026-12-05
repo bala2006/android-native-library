@@ -1,31 +1,5 @@
 [
   {
-    "id": "graphics/vector-geometry",
-    "path": "skills/graphics/vector-geometry/SKILL.md",
-    "keywords": [
-      "vector",
-      "bezier",
-      "path",
-      "boolean",
-      "geometry",
-      "canvas"
-    ],
-    "description": "Normalize paths; compose via transforms and Boolean operations; cache static paths and gradients; check aspect and clipping."
-  },
-  {
-    "id": "graphics/procedural-art",
-    "path": "skills/graphics/procedural-art/SKILL.md",
-    "keywords": [
-      "procedural",
-      "art",
-      "texture",
-      "paper",
-      "watercolor",
-      "noise"
-    ],
-    "description": "Generate original shapes, seeded noise and palettes; separate geometry and style; reuse static layers; avoid costly per-frame allocation."
-  },
-  {
     "id": "graphics/agsl",
     "path": "skills/graphics/agsl/SKILL.md",
     "keywords": [
@@ -35,6 +9,35 @@
       "renderEffect"
     ],
     "description": "Check Android 13/API 33 availability; compile shader, bind resolution/time uniforms and handle color space; provide Canvas fallback."
+  },
+  {
+    "id": "graphics/compose-drawing-performance",
+    "path": "skills/graphics/compose-drawing-performance/SKILL.md",
+    "keywords": [
+      "compose",
+      "drawWithCache",
+      "graphicsLayer",
+      "path",
+      "shader",
+      "allocations",
+      "performance"
+    ],
+    "description": "Cache stable paths/brushes per size and theme with drawWithCache; read rapidly changing state inside draw or graphicsLayer lambda when appropriate. Layout-affecting changes still need layout. Separate static and animated layers. Avoid creating paths or collections per frame; stop clocks while invisible. Profile release builds before claiming gain."
+  },
+  {
+    "id": "graphics/gpu-resource-lifecycle",
+    "path": "skills/graphics/gpu-resource-lifecycle/SKILL.md",
+    "keywords": [
+      "gpu",
+      "vulkan",
+      "egl",
+      "surface",
+      "swapchain",
+      "lifecycle",
+      "resource",
+      "synchronization"
+    ],
+    "description": "Treat surface, context and swapchain as distinct lifetimes. Recreate resources after context loss or resize; keep render work on owner thread. Vulkan use fences/semaphores correctly and wait for affected work before destruction; handle out-of-date/suboptimal results and device loss. Validate layers and profile frame pacing. Never claim a portable full renderer from one shader."
   },
   {
     "id": "graphics/opengl-es",
@@ -50,6 +53,58 @@
     "description": "Choose required GLES version; manage context loss, shader compile/link logs, buffers, textures and lifecycle; render on owning thread."
   },
   {
+    "id": "graphics/particles",
+    "path": "skills/graphics/particles/SKILL.md",
+    "keywords": [
+      "particle",
+      "emitter",
+      "effects",
+      "simulation"
+    ],
+    "description": "Use deterministic seeded emission, bounded particle pool, dt clamp, batched draws and reduced-motion limits."
+  },
+  {
+    "id": "graphics/procedural-art",
+    "path": "skills/graphics/procedural-art/SKILL.md",
+    "keywords": [
+      "procedural",
+      "art",
+      "texture",
+      "paper",
+      "watercolor",
+      "noise"
+    ],
+    "description": "Generate original shapes, seeded noise and palettes; separate geometry and style; reuse static layers; avoid costly per-frame allocation."
+  },
+  {
+    "id": "graphics/render-backend-selection",
+    "path": "skills/graphics/render-backend-selection/SKILL.md",
+    "keywords": [
+      "render",
+      "backend",
+      "canvas",
+      "agsl",
+      "opengl",
+      "vulkan",
+      "gpu",
+      "capability"
+    ],
+    "description": "Choose Compose UI for controls and Canvas for vector art. Choose AGSL for pixel effects only when API 33+ and shader works. Move to GLES/Vulkan only with measurable requirement and proven device features. Reject Vulkan solely for a gradient or mascot. Probe capabilities, define quality tiers and fallback, measure actual frame time and battery."
+  },
+  {
+    "id": "graphics/vector-geometry",
+    "path": "skills/graphics/vector-geometry/SKILL.md",
+    "keywords": [
+      "vector",
+      "bezier",
+      "path",
+      "boolean",
+      "geometry",
+      "canvas"
+    ],
+    "description": "Normalize paths; compose via transforms and Boolean operations; cache static paths and gradients; check aspect and clipping."
+  },
+  {
     "id": "graphics/vulkan",
     "path": "skills/graphics/vulkan/SKILL.md",
     "keywords": [
@@ -60,16 +115,5 @@
       "swapchain"
     ],
     "description": "Use only when measured needs justify it. Probe features; validate synchronization, swapchain recreation, memory lifetime and fallback; run validation layers."
-  },
-  {
-    "id": "graphics/particles",
-    "path": "skills/graphics/particles/SKILL.md",
-    "keywords": [
-      "particle",
-      "emitter",
-      "effects",
-      "simulation"
-    ],
-    "description": "Use deterministic seeded emission, bounded particle pool, dt clamp, batched draws and reduced-motion limits."
   }
 ]

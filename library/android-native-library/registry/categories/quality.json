@@ -12,6 +12,35 @@
     "description": "Use semantics, meaningful labels, focus order, 48dp targets, contrast and non-color signals. Test large text and reduced motion."
   },
   {
+    "id": "quality/agent-evaluation",
+    "path": "skills/quality/agent-evaluation/SKILL.md",
+    "keywords": [
+      "agent",
+      "token",
+      "cost",
+      "activation",
+      "routing",
+      "benchmark",
+      "delegation",
+      "context"
+    ],
+    "description": "Compare same host/model/tool permissions on identical tasks with fresh sessions and randomized ordering. Record actual tokens only from host telemetry, guide IDs, task count, checks, output quality and elapsed time. Verify fresh specialist contexts with task packet metadata; report missing telemetry. Never equate keyword recall with agent quality."
+  },
+  {
+    "id": "quality/frame-budget",
+    "path": "skills/quality/frame-budget/SKILL.md",
+    "keywords": [
+      "frame",
+      "budget",
+      "jank",
+      "macrobenchmark",
+      "perfetto",
+      "baseline",
+      "profiles"
+    ],
+    "description": "Use measured refresh interval (16.67ms at 60Hz, 8.33ms at 120Hz); distinguish CPU, GPU, frame deadlines and startup. Use release/profileable benchmarks, JankStats or Perfetto as appropriate. Record p50/p95/p99 and device/thermal conditions. Fix dominant bottleneck first; no fabricated FPS."
+  },
+  {
     "id": "quality/performance",
     "path": "skills/quality/performance/SKILL.md",
     "keywords": [
@@ -25,16 +54,18 @@
     "description": "Measure on named device, report p50/p95 frame time, allocation and startup; cache static paths and isolate draw invalidation. Avoid claims without measurement."
   },
   {
-    "id": "quality/visual-review",
-    "path": "skills/quality/visual-review/SKILL.md",
+    "id": "quality/screenshot-regression",
+    "path": "skills/quality/screenshot-regression/SKILL.md",
     "keywords": [
       "screenshot",
+      "preview",
+      "regression",
       "visual",
-      "test",
-      "responsive",
-      "quality"
+      "testing",
+      "compose",
+      "device"
     ],
-    "description": "Render and inspect representative screens at varied widths, font scales, locales and insets. Reject clipping, overlaps, unreadable data, inconsistent geometry."
+    "description": "Use stable deterministic data and motion clock, capture compact/medium/expanded widths, font scales, locales, themes and short windows. Baselines must be reviewed, not automatically overwritten. Use same renderer/environment for comparisons, then real device for GPU and lifecycle checks. Save artifacts and report unsupported checks."
   },
   {
     "id": "quality/security",
@@ -46,5 +77,17 @@
       "permission"
     ],
     "description": "Minimize permissions and collected data, protect secrets, avoid logging sensitive values, validate input and network errors."
+  },
+  {
+    "id": "quality/visual-review",
+    "path": "skills/quality/visual-review/SKILL.md",
+    "keywords": [
+      "screenshot",
+      "visual",
+      "test",
+      "responsive",
+      "quality"
+    ],
+    "description": "Render and inspect representative screens at varied widths, font scales, locales and insets. Reject clipping, overlaps, unreadable data, inconsistent geometry."
   }
 ]

@@ -1,0 +1,14 @@
+{
+  "id": "quality/screenshot-regression",
+  "path": "skills/quality/screenshot-regression/SKILL.md",
+  "keywords": [
+    "screenshot",
+    "preview",
+    "regression",
+    "visual",
+    "testing",
+    "compose",
+    "device"
+  ],
+  "description": "Use stable deterministic data and motion clock, capture compact/medium/expanded widths, font scales, locales, themes and short windows. Baselines must be reviewed, not automatically overwritten. Use same renderer/environment for comparisons, then real device for GPU and lifecycle checks. Save artifacts and report unsupported checks."
+}

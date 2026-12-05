@@ -15,17 +15,31 @@
     "description": "Build recognizable silhouettes from normalized primitives and Bezier paths; separate species morphology (avian, biped, quadruped, serpentine, aquatic, arthropod) from style and rig."
   },
   {
-    "id": "characters/rigging",
-    "path": "skills/characters/rigging/SKILL.md",
+    "id": "characters/behavior",
+    "path": "skills/characters/behavior/SKILL.md",
     "keywords": [
-      "rig",
-      "bone",
-      "joint",
-      "pivot",
-      "inverse",
-      "kinematics"
+      "mascot",
+      "behavior",
+      "emotion",
+      "state",
+      "animation"
     ],
-    "description": "Use parent-before-child transforms, explicit local pivots and constraints; separate geometry from pose; validate cycles and rest pose."
+    "description": "Map app events to idle, curious, select, progress, celebrate; blend or interrupt states cleanly; stop offscreen and offer static reduced-motion pose."
+  },
+  {
+    "id": "characters/inverse-kinematics",
+    "path": "skills/characters/inverse-kinematics/SKILL.md",
+    "keywords": [
+      "inverse",
+      "kinematics",
+      "ik",
+      "limb",
+      "foot",
+      "plant",
+      "joint",
+      "character"
+    ],
+    "description": "Use analytic two-bone IK for simple legs: clamp target to reachable annulus, derive elbow by cosine rule and choose bend sign. Handle zero distance with stable fallback direction. For multi-leg locomotion separate stance/swing and lock contact points; avoid sliding and singular jumps. Validate lengths, reachability and bend continuity."
   },
   {
     "id": "characters/locomotion",
@@ -42,15 +56,31 @@
     "description": "Choose species-specific gait: alternating legs, wing cycles, segmented traveling wave or fin oscillation. Use phase offsets, root movement and planted-foot constraints; verify loop seams."
   },
   {
-    "id": "characters/behavior",
-    "path": "skills/characters/behavior/SKILL.md",
+    "id": "characters/rigging",
+    "path": "skills/characters/rigging/SKILL.md",
     "keywords": [
-      "mascot",
-      "behavior",
-      "emotion",
-      "state",
-      "animation"
+      "rig",
+      "bone",
+      "joint",
+      "pivot",
+      "inverse",
+      "kinematics"
     ],
-    "description": "Map app events to idle, curious, select, progress, celebrate; blend or interrupt states cleanly; stop offscreen and offer static reduced-motion pose."
+    "description": "Use parent-before-child transforms, explicit local pivots and constraints; separate geometry from pose; validate cycles and rest pose."
+  },
+  {
+    "id": "characters/shape-styles",
+    "path": "skills/characters/shape-styles/SKILL.md",
+    "keywords": [
+      "animal",
+      "mascot",
+      "style",
+      "origami",
+      "paper",
+      "watercolor",
+      "vector",
+      "character"
+    ],
+    "description": "Keep morphology, path geometry, joint rig, palette and style independent. Define silhouette and proportions from species features; design overlapping parts and pivots before texture. Use crisp polygons for origami, smooth curves for soft vector, layered translucent noise for watercolor; avoid hardcoded reference mascot. Verify recognizability at 32dp and hero size."
   }
 ]

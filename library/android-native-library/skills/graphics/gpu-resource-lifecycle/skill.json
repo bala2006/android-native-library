@@ -1,0 +1,15 @@
+{
+  "id": "graphics/gpu-resource-lifecycle",
+  "path": "skills/graphics/gpu-resource-lifecycle/SKILL.md",
+  "keywords": [
+    "gpu",
+    "vulkan",
+    "egl",
+    "surface",
+    "swapchain",
+    "lifecycle",
+    "resource",
+    "synchronization"
+  ],
+  "description": "Treat surface, context and swapchain as distinct lifetimes. Recreate resources after context loss or resize; keep render work on owner thread. Vulkan use fences/semaphores correctly and wait for affected work before destruction; handle out-of-date/suboptimal results and device loss. Validate layers and profile frame pacing. Never claim a portable full renderer from one shader."
+}

@@ -1,15 +1,83 @@
 [
   {
-    "id": "design/spatial-design",
-    "path": "skills/design/spatial-design/SKILL.md",
+    "id": "design/adaptive-illustration",
+    "path": "skills/design/adaptive-illustration/SKILL.md",
     "keywords": [
-      "spacing",
-      "padding",
-      "margin",
-      "rhythm",
-      "gutter"
+      "illustration",
+      "aspect",
+      "ratio",
+      "vector",
+      "resize"
     ],
-    "description": "Choose semantic 4/6/8-multiple tokens; group related items with smaller gaps; use larger gaps between sections; avoid blank filler. Verify baseline alignment and content fit."
+    "description": "Normalize art coordinates, preserve aspect ratio, separate decorative art from semantic controls. Adjust anchors and safe space, not text scale."
+  },
+  {
+    "id": "design/adaptive-navigation",
+    "path": "skills/design/adaptive-navigation/SKILL.md",
+    "keywords": [
+      "navigation",
+      "rail",
+      "bottom",
+      "bar",
+      "panes"
+    ],
+    "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
+  },
+  {
+    "id": "design/component-proportions",
+    "path": "skills/design/component-proportions/SKILL.md",
+    "keywords": [
+      "component",
+      "proportions",
+      "layout",
+      "size",
+      "card",
+      "button",
+      "icon",
+      "radius"
+    ],
+    "description": "Use semantic dimension roles rather than global scaling. Start at 48dp interactive area, 52/56dp control min height, 16/20/24dp padding, 16/20/24dp card radius. Use concentric inner radii only for aligned nested geometry. Maintain touch area when visible glyph is smaller. At large text allow height to grow. Verify 320dp and 200% text without clipping."
+  },
+  {
+    "id": "design/contrast-color",
+    "path": "skills/design/contrast-color/SKILL.md",
+    "keywords": [
+      "color",
+      "contrast",
+      "wcag",
+      "palette",
+      "theme",
+      "accessibility"
+    ],
+    "description": "Measure linearized sRGB relative luminance and composite translucent surfaces on the actual backing color before contrast checks. Target 4.5:1 for ordinary text, 3:1 for qualifying large text and meaningful nontext UI. Keep semantic roles rather than a universal palette; test both supported themes, disabled states and status indicators. Never use hue alone."
+  },
+  {
+    "id": "design/data-density",
+    "path": "skills/design/data-density/SKILL.md",
+    "keywords": [
+      "dashboard",
+      "data",
+      "density",
+      "chart",
+      "metrics",
+      "layout",
+      "typography"
+    ],
+    "description": "Rank content by user task. Allocate stable number widths with tabular digits, switch labels below rings when constrained, and move supporting facts into disclosure. Use chart domains, units and accessible summaries. Missing is not zero. Do not shrink fonts to squeeze every metric into one row. Test long labels and extreme values."
+  },
+  {
+    "id": "design/design-token-audit",
+    "path": "skills/design/design-token-audit/SKILL.md",
+    "keywords": [
+      "design",
+      "tokens",
+      "spacing",
+      "radius",
+      "lint",
+      "audit",
+      "geometry"
+    ],
+    "description": "Define per-project semantic tokens and use them consistently. Every intentional constant dp size uses a 4/6/8 multiple; allow zero, measured constraints, system insets, proportional geometry, optical stroke and accessibility exceptions with reasons. Static checks are advisory when source expressions cannot be resolved; do not rewrite framework measurements. Review raw constants, aliases and repeated magic values."
   },
   {
     "id": "design/dimension-system",
@@ -25,6 +93,20 @@
     "description": "Use 4/6/8 multiples for intentional sizes and minimum heights; flexible measured widths remain continuous. Touch targets at least 48dp. Test text growth."
   },
   {
+    "id": "design/foldable-panes",
+    "path": "skills/design/foldable-panes/SKILL.md",
+    "keywords": [
+      "foldable",
+      "hinge",
+      "tablet",
+      "list",
+      "detail",
+      "navigation",
+      "rail"
+    ],
+    "description": "Classify app window, not device identity. Select list-detail, supporting pane or single content pane based on available width and hinge posture. Use Material adaptive APIs appropriate to installed version. Retain selection and navigation state across folding and resize. Avoid placing essential controls across occluding hinges. Test split-screen and landscape."
+  },
+  {
     "id": "design/radius-system",
     "path": "skills/design/radius-system/SKILL.md",
     "keywords": [
@@ -35,6 +117,19 @@
       "concentric"
     ],
     "description": "Use semantic radius tokens; concentric inner radius=max(0,outer-inset); pill radius derives from bounds. Avoid unrelated radius choices; check actual geometry."
+  },
+  {
+    "id": "design/responsive-charts",
+    "path": "skills/design/responsive-charts/SKILL.md",
+    "keywords": [
+      "chart",
+      "data",
+      "visualization",
+      "progress",
+      "ring",
+      "nutrition"
+    ],
+    "description": "Compute cell width from constraints; switch compact labels to stacked mode; clamp decorative size, keep text readable and announce actual values including missing data."
   },
   {
     "id": "design/responsive-layout",
@@ -63,41 +158,16 @@
     "description": "Define semantic title/body/label roles, serif/sans/mono where appropriate; use sp without double scaling; reflow for translated and 200% text. Avoid fixed text container heights."
   },
   {
-    "id": "design/adaptive-navigation",
-    "path": "skills/design/adaptive-navigation/SKILL.md",
+    "id": "design/spatial-design",
+    "path": "skills/design/spatial-design/SKILL.md",
     "keywords": [
-      "navigation",
-      "rail",
-      "bottom",
-      "bar",
-      "panes"
+      "spacing",
+      "padding",
+      "margin",
+      "rhythm",
+      "gutter"
     ],
-    "description": "Switch bar/rail/panes based on actual window; reserve inset and content clearance; preserve route state across layout switches."
-  },
-  {
-    "id": "design/adaptive-illustration",
-    "path": "skills/design/adaptive-illustration/SKILL.md",
-    "keywords": [
-      "illustration",
-      "aspect",
-      "ratio",
-      "vector",
-      "resize"
-    ],
-    "description": "Normalize art coordinates, preserve aspect ratio, separate decorative art from semantic controls. Adjust anchors and safe space, not text scale."
-  },
-  {
-    "id": "design/responsive-charts",
-    "path": "skills/design/responsive-charts/SKILL.md",
-    "keywords": [
-      "chart",
-      "data",
-      "visualization",
-      "progress",
-      "ring",
-      "nutrition"
-    ],
-    "description": "Compute cell width from constraints; switch compact labels to stacked mode; clamp decorative size, keep text readable and announce actual values including missing data."
+    "description": "Choose semantic 4/6/8-multiple tokens; group related items with smaller gaps; use larger gaps between sections; avoid blank filler. Verify baseline alignment and content fit."
   },
   {
     "id": "design/surface-design",

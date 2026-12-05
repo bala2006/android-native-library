@@ -1,0 +1,12 @@
+uniform float2 resolution;
+uniform float time;
+uniform half4 tint;
+half4 main(float2 p) {
+    float2 q=(p-resolution*0.5)/max(1.0,min(resolution.x,resolution.y));
+    float a=atan(q.y,q.x);
+    float radius=0.28+0.018*sin(3.0*a+time)+0.012*cos(5.0*a-time*0.7);
+    float edge=1.0-smoothstep(radius-0.018,radius+0.018,length(q));
+    float glow=exp(-10.0*max(0.0,length(q)-radius))*0.18;
+    half alpha=half(clamp(edge+glow,0.0,1.0))*tint.a;
+    return half4(tint.rgb*alpha,alpha);
+}

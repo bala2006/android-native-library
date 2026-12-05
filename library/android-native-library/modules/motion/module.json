@@ -1,0 +1,7 @@
+{
+  "id": "motion",
+  "runtime": "kotlin-jvm",
+  "path": "modules/motion/Motion.kt",
+  "description": "Analytic springs, waves and phase-driven motion",
+  "status": "reference-code"
+}

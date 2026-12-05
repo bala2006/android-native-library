@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "id": "character",
+    "runtime": "kotlin-jvm",
+    "path": "modules/character/Character.kt",
+    "description": "Species-specific joint pose recipes and reusable rig topology",
+    "status": "reference-code"
+  },
+  {
+    "id": "compose-adaptive",
+    "runtime": "android-compose",
+    "path": "modules/compose-adaptive/Adaptive.kt",
+    "description": "Composable adaptive grid, tokens and code-drawn mascot example",
+    "status": "unverified-android"
+  },
+  {
+    "id": "geometry",
+    "runtime": "kotlin-jvm",
+    "path": "modules/geometry/Geometry.kt",
+    "description": "4/6/8 geometry, bounded snapping, adaptive grids and nested radius",
+    "status": "reference-code"
+  },
+  {
+    "id": "motion",
+    "runtime": "kotlin-jvm",
+    "path": "modules/motion/Motion.kt",
+    "description": "Analytic springs, waves and phase-driven motion",
+    "status": "reference-code"
+  },
+  {
+    "id": "native-math",
+    "runtime": "cpp17",
+    "path": "modules/native-math/geometry.hpp",
+    "description": "Portable geometry and motion math",
+    "status": "reference-code"
+  },
+  {
+    "id": "onboarding",
+    "runtime": "kotlin-jvm",
+    "path": "modules/onboarding/Flow.kt",
+    "description": "Branching flow with downstream answer invalidation",
+    "status": "reference-code"
+  },
+  {
+    "id": "rig",
+    "runtime": "kotlin-jvm",
+    "path": "modules/rig/Rig.kt",
+    "description": "Validated hierarchical 2D joints and world transforms",
+    "status": "reference-code"
+  },
+  {
+    "id": "shaders",
+    "runtime": "android-agsl",
+    "path": "modules/shaders/orb.agsl",
+    "description": "Code-driven soft orb shader",
+    "status": "unverified-android"
+  }
+]

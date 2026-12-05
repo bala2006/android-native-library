@@ -8,3 +8,8 @@ One canonical library; generated category registries and host distributions; a r
 Reference tests and CI validate selected algorithms and the installer. Native Android rendering, real-host activation, subagent isolation, visual quality and comparative token savings require separate evaluation. GPU guides are not complete renderers. See docs/EVIDENCE.md.
 ## Source provenance
 Architecture inspired by GameDNA. Original generalizations of design, layout, illustration and rendering patterns observed in Soma/NeXtStep and Luna Calorie. No private app assets, business logic or user data are included.
+
+## Specialist installation
+Use --global instead of --target PROJECT for user scope. Codex, Claude Code and Kiro receive generated anl-* native specialist profiles, plus one discoverable root skill. Generic hosts receive a skill only. See docs/COMPATIBILITY.md. Run npm run build before installing; generated artifacts are intentionally not tracked.
+## Reference modules
+Geometry (4/6/8), motion, joint rigging, morphology pose recipes, branching onboarding, C++ math, a Compose adaptive-grid sample and AGSL orb source. The latter two require an Android project/device for verification. Use bash scripts/test-reference.sh to compile and test JVM/C++ modules. See docs/EVALUATION.md.

@@ -1,0 +1,2 @@
+# Character reference
+Normalized joints are starting morphology recipes, not finished animals. Design a unique silhouette, draw independent body parts with local pivots, then evaluate pose and world transforms. For avian movement use opposed wing rotations; for serpentine use phase lag along the chain; for quadrupeds add species-specific foot planting and IK; the simple pose generator does not implement realistic locomotion. Keep style separate from shape. Test loop continuity and reduced motion. Adapt paths to Canvas or an explicitly supported renderer.

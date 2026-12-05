@@ -1,0 +1,7 @@
+{
+  "id": "rig",
+  "runtime": "kotlin-jvm",
+  "path": "modules/rig/Rig.kt",
+  "description": "Validated hierarchical 2D joints and world transforms",
+  "status": "reference-code"
+}

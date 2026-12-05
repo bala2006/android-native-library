@@ -46,7 +46,23 @@
     "runtime": "android-compose",
     "path": "modules/compose-adaptive/Adaptive.kt",
     "description": "Composable adaptive grid, tokens and code-drawn mascot example",
-    "status": "unverified-android"
+    "status": "unverified-android",
+    "dependencies": [
+      "geometry",
+      "design-system",
+      "character-art"
+    ]
+  },
+  {
+    "id": "design-system",
+    "runtime": "android-compose",
+    "path": "modules/design-system/DesignTokens.kt",
+    "description": "Theme-scoped semantic geometry and shared stateless Compose controls",
+    "status": "unverified-android",
+    "files": [
+      "DesignTokens.kt",
+      "Components.kt"
+    ]
   },
   {
     "id": "geometry",

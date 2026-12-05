@@ -3,5 +3,10 @@
   "runtime": "android-compose",
   "path": "modules/compose-adaptive/Adaptive.kt",
   "description": "Composable adaptive grid, tokens and code-drawn mascot example",
-  "status": "unverified-android"
+  "status": "unverified-android",
+  "dependencies": [
+    "geometry",
+    "design-system",
+    "character-art"
+  ]
 }

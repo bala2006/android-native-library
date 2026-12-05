@@ -18,7 +18,7 @@ android {
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     val modules = rootProject.projectDir.resolve("../../library/android-native-library/modules")
     sourceSets.getByName("main").java.srcDirs(
-        listOf("geometry","compose-adaptive","character-art","agsl-adapter","gles-sample","adaptive-layout","color","ik","particles","backend","motion","rig","character","onboarding").map { modules.resolve(it) }
+        listOf("geometry","design-system","compose-adaptive","character-art","agsl-adapter","gles-sample","adaptive-layout","color","ik","particles","backend","motion","rig","character","onboarding").map { modules.resolve(it) }
     )
 }
 kotlin { jvmToolchain(17) }

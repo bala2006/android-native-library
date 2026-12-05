@@ -1,9 +1,44 @@
 [
   {
+    "id": "adaptive-layout",
+    "runtime": "kotlin-jvm",
+    "path": "modules/adaptive-layout/AdaptiveLayout.kt",
+    "description": "Window and local constraint decisions, adaptive metrics and panes",
+    "status": "reference-code"
+  },
+  {
+    "id": "agsl-adapter",
+    "runtime": "android-compose",
+    "path": "modules/agsl-adapter/ShaderOrb.kt",
+    "description": "API-33 AGSL runtime shader with Canvas fallback",
+    "status": "unverified-android"
+  },
+  {
+    "id": "backend",
+    "runtime": "kotlin-jvm",
+    "path": "modules/backend/Backend.kt",
+    "description": "Capability-aware graphics backend and fallback policy",
+    "status": "reference-code"
+  },
+  {
     "id": "character",
     "runtime": "kotlin-jvm",
     "path": "modules/character/Character.kt",
     "description": "Species-specific joint pose recipes and reusable rig topology",
+    "status": "reference-code"
+  },
+  {
+    "id": "character-art",
+    "runtime": "android-compose",
+    "path": "modules/character-art/CreatureArt.kt",
+    "description": "Original cached vector creatures with independent procedural motion",
+    "status": "unverified-android"
+  },
+  {
+    "id": "color",
+    "runtime": "kotlin-jvm",
+    "path": "modules/color/ColorMath.kt",
+    "description": "WCAG luminance, compositing and contrast",
     "status": "reference-code"
   },
   {
@@ -18,6 +53,20 @@
     "runtime": "kotlin-jvm",
     "path": "modules/geometry/Geometry.kt",
     "description": "4/6/8 geometry, bounded snapping, adaptive grids and nested radius",
+    "status": "reference-code"
+  },
+  {
+    "id": "gles-sample",
+    "runtime": "android-gles2",
+    "path": "modules/gles-sample/GlesOrb.kt",
+    "description": "Minimal GLES2 shader renderer lifecycle sample",
+    "status": "unverified-android"
+  },
+  {
+    "id": "ik",
+    "runtime": "kotlin-jvm",
+    "path": "modules/ik/Ik.kt",
+    "description": "Analytic two-bone inverse kinematics",
     "status": "reference-code"
   },
   {
@@ -39,6 +88,13 @@
     "runtime": "kotlin-jvm",
     "path": "modules/onboarding/Flow.kt",
     "description": "Branching flow with downstream answer invalidation",
+    "status": "reference-code"
+  },
+  {
+    "id": "particles",
+    "runtime": "kotlin-jvm",
+    "path": "modules/particles/Particles.kt",
+    "description": "Bounded deterministic particle simulation",
     "status": "reference-code"
   },
   {

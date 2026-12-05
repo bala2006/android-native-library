@@ -1,0 +1,7 @@
+{
+  "id": "gles-sample",
+  "runtime": "android-gles2",
+  "path": "modules/gles-sample/GlesOrb.kt",
+  "description": "Minimal GLES2 shader renderer lifecycle sample",
+  "status": "unverified-android"
+}

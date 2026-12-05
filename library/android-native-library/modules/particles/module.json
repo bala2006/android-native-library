@@ -1,0 +1,7 @@
+{
+  "id": "particles",
+  "runtime": "kotlin-jvm",
+  "path": "modules/particles/Particles.kt",
+  "description": "Bounded deterministic particle simulation",
+  "status": "reference-code"
+}

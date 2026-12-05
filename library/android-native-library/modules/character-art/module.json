@@ -1,0 +1,7 @@
+{
+  "id": "character-art",
+  "runtime": "android-compose",
+  "path": "modules/character-art/CreatureArt.kt",
+  "description": "Original cached vector creatures with independent procedural motion",
+  "status": "unverified-android"
+}

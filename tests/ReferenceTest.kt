@@ -17,5 +17,6 @@ fun main(){
     for(kind in Morphology.entries){val j=joints(kind);check(worldTransforms(j,pose(kind,1.0)).size==j.size);check(pose(kind,1.0,reducedMotion=true).isEmpty())}
     val flow=Flow(mapOf("goal" to Step("goal"){if(it["goal"]=="a")"a" else "b"},"a" to Step("a"){null},"b" to Step("b"){null}),"goal")
     check(!flow.advance());flow.answer("a");check(flow.advance());flow.answer("old");check(flow.back());flow.answer("b");check(flow.advance());check(flow.current=="b" && "a" !in flow.snapshot());flow.answer("new");check(flow.advance()&&flow.completed)
+    advancedTests()
     println("Kotlin reference checks passed")
 }

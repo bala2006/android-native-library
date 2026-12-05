@@ -1,0 +1,7 @@
+{
+  "id": "adaptive-layout",
+  "runtime": "kotlin-jvm",
+  "path": "modules/adaptive-layout/AdaptiveLayout.kt",
+  "description": "Window and local constraint decisions, adaptive metrics and panes",
+  "status": "reference-code"
+}

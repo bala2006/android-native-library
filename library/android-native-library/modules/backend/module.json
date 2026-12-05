@@ -1,0 +1,7 @@
+{
+  "id": "backend",
+  "runtime": "kotlin-jvm",
+  "path": "modules/backend/Backend.kt",
+  "description": "Capability-aware graphics backend and fallback policy",
+  "status": "reference-code"
+}

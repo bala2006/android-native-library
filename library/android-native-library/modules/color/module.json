@@ -1,0 +1,7 @@
+{
+  "id": "color",
+  "runtime": "kotlin-jvm",
+  "path": "modules/color/ColorMath.kt",
+  "description": "WCAG luminance, compositing and contrast",
+  "status": "reference-code"
+}

@@ -13,3 +13,6 @@ Architecture inspired by GameDNA. Original generalizations of design, layout, il
 Use --global instead of --target PROJECT for user scope. Codex, Claude Code and Kiro receive generated anl-* native specialist profiles, plus one discoverable root skill. Generic hosts receive a skill only. See docs/COMPATIBILITY.md. Run npm run build before installing; generated artifacts are intentionally not tracked.
 ## Reference modules
 Geometry (4/6/8), motion, joint rigging, morphology pose recipes, branching onboarding, C++ math, a Compose adaptive-grid sample and AGSL orb source. The latter two require an Android project/device for verification. Use bash scripts/test-reference.sh to compile and test JVM/C++ modules. See docs/EVALUATION.md.
+
+## Research and Android showcase
+51 targeted guides and 16 reference modules. Research sources in docs/RESEARCH.md; style selection in docs/DESIGN-PROFILES.md. Run the pure reference suite, then build examples/android-showcase with Android SDK 35 and Gradle 8.10.2. CI compiles the app and instrumentation test APK; device execution and live host evaluation are separate gates. Use node library/android-native-library/scripts/validate-tokens.mjs <contract.json> to enforce intentional 4/6/8 dimensions.

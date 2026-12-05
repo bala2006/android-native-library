@@ -1,0 +1,14 @@
+{
+  "id": "characters/locomotion",
+  "path": "skills/characters/locomotion/SKILL.md",
+  "keywords": [
+    "walk",
+    "gait",
+    "fly",
+    "swim",
+    "crawl",
+    "snake",
+    "animation"
+  ],
+  "description": "Choose species-specific gait: alternating legs, wing cycles, segmented traveling wave or fin oscillation. Use phase offsets, root movement and planted-foot constraints; verify loop seams."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "graphics/procedural-art",
+  "path": "skills/graphics/procedural-art/SKILL.md",
+  "keywords": [
+    "procedural",
+    "art",
+    "texture",
+    "paper",
+    "watercolor",
+    "noise"
+  ],
+  "description": "Generate original shapes, seeded noise and palettes; separate geometry and style; reuse static layers; avoid costly per-frame allocation."
+}

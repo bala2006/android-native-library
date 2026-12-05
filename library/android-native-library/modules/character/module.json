@@ -1,0 +1,7 @@
+{
+  "id": "character",
+  "runtime": "kotlin-jvm",
+  "path": "modules/character/Character.kt",
+  "description": "Species-specific joint pose recipes and reusable rig topology",
+  "status": "reference-code"
+}

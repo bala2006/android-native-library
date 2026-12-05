@@ -1,0 +1,7 @@
+{
+  "id": "native-math",
+  "runtime": "cpp17",
+  "path": "modules/native-math/geometry.hpp",
+  "description": "Portable geometry and motion math",
+  "status": "reference-code"
+}

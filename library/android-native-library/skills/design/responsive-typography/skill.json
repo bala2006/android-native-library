@@ -1,0 +1,13 @@
+{
+  "id": "design/responsive-typography",
+  "path": "skills/design/responsive-typography/SKILL.md",
+  "keywords": [
+    "typography",
+    "font",
+    "text",
+    "scale",
+    "sp",
+    "editorial"
+  ],
+  "description": "Define semantic title/body/label roles, serif/sans/mono where appropriate; use sp without double scaling; reflow for translated and 200% text. Avoid fixed text container heights."
+}

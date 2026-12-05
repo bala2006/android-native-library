@@ -1,0 +1,7 @@
+{
+  "id": "onboarding",
+  "runtime": "kotlin-jvm",
+  "path": "modules/onboarding/Flow.kt",
+  "description": "Branching flow with downstream answer invalidation",
+  "status": "reference-code"
+}

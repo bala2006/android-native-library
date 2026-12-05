@@ -1,0 +1,7 @@
+{
+  "id": "geometry",
+  "runtime": "kotlin-jvm",
+  "path": "modules/geometry/Geometry.kt",
+  "description": "4/6/8 geometry, bounded snapping, adaptive grids and nested radius",
+  "status": "reference-code"
+}

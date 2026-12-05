@@ -1,0 +1,15 @@
+{
+  "id": "quality/agent-evaluation",
+  "path": "skills/quality/agent-evaluation/SKILL.md",
+  "keywords": [
+    "agent",
+    "token",
+    "cost",
+    "activation",
+    "routing",
+    "benchmark",
+    "delegation",
+    "context"
+  ],
+  "description": "Compare same host/model/tool permissions on identical tasks with fresh sessions and randomized ordering. Record actual tokens only from host telemetry, guide IDs, task count, checks, output quality and elapsed time. Verify fresh specialist contexts with task packet metadata; report missing telemetry. Never equate keyword recall with agent quality."
+}

@@ -1,0 +1,13 @@
+{
+  "id": "characters/rigging",
+  "path": "skills/characters/rigging/SKILL.md",
+  "keywords": [
+    "rig",
+    "bone",
+    "joint",
+    "pivot",
+    "inverse",
+    "kinematics"
+  ],
+  "description": "Use parent-before-child transforms, explicit local pivots and constraints; separate geometry from pose; validate cycles and rest pose."
+}

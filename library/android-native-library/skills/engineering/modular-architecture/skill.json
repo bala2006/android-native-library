@@ -1,0 +1,16 @@
+{
+  "id": "engineering/modular-architecture",
+  "path": "skills/engineering/modular-architecture/SKILL.md",
+  "keywords": [
+    "modular",
+    "architecture",
+    "module",
+    "dependency",
+    "core",
+    "feature",
+    "package",
+    "layers",
+    "maintainability"
+  ],
+  "description": "Design around high cohesion and explicit ownership. Start with packages in a small app; promote to Gradle modules when build isolation, ownership or dependency boundaries justify it. App composes features; features use domain/data contracts and core UI; core must never import features. Keep implementations internal, use API dependencies only when exposed, avoid cycles and shared dumping grounds. Record dependencies, check graph, build affected variants."
+}

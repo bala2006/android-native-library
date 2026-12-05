@@ -1,0 +1,12 @@
+{
+  "id": "engineering/architecture",
+  "path": "skills/engineering/architecture/SKILL.md",
+  "keywords": [
+    "architecture",
+    "repository",
+    "state",
+    "viewmodel",
+    "modular"
+  ],
+  "description": "Use unidirectional events/state, dependency boundaries and clear ownership; choose complexity by scope. Test domain logic without Android runtime."
+}

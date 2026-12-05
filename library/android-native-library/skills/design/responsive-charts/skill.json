@@ -1,0 +1,13 @@
+{
+  "id": "design/responsive-charts",
+  "path": "skills/design/responsive-charts/SKILL.md",
+  "keywords": [
+    "chart",
+    "data",
+    "visualization",
+    "progress",
+    "ring",
+    "nutrition"
+  ],
+  "description": "Compute cell width from constraints; switch compact labels to stacked mode; clamp decorative size, keep text readable and announce actual values including missing data."
+}

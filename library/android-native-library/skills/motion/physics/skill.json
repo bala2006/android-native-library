@@ -1,0 +1,12 @@
+{
+  "id": "motion/physics",
+  "path": "skills/motion/physics/SKILL.md",
+  "keywords": [
+    "spring",
+    "damping",
+    "inertia",
+    "squash",
+    "stretch"
+  ],
+  "description": "Use time-based damped oscillator, exponential decay and bounded deformation. Separate simulation from rendering; reduced-motion jumps to meaningful final state."
+}

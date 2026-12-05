@@ -1,0 +1,13 @@
+{
+  "id": "design/surface-design",
+  "path": "skills/design/surface-design/SKILL.md",
+  "keywords": [
+    "surface",
+    "shadow",
+    "glass",
+    "blur",
+    "elevation",
+    "border"
+  ],
+  "description": "Use borders for ordinary grouping and elevation only where depth matters. Prefer baked gradients when live backdrop effects offer no benefit; cache stable resources."
+}

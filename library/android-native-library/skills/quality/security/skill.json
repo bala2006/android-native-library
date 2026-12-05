@@ -1,0 +1,11 @@
+{
+  "id": "quality/security",
+  "path": "skills/quality/security/SKILL.md",
+  "keywords": [
+    "security",
+    "privacy",
+    "storage",
+    "permission"
+  ],
+  "description": "Minimize permissions and collected data, protect secrets, avoid logging sensitive values, validate input and network errors."
+}

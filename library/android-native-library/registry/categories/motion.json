@@ -1,0 +1,50 @@
+[
+  {
+    "id": "motion/choreography",
+    "path": "skills/motion/choreography/SKILL.md",
+    "keywords": [
+      "motion",
+      "animation",
+      "transition",
+      "reveal",
+      "sequence"
+    ],
+    "description": "Use purposeful anticipation, response, settling and stagger; use short, interruptible transitions; preserve focus and avoid unnecessary waiting."
+  },
+  {
+    "id": "motion/gestures",
+    "path": "skills/motion/gestures/SKILL.md",
+    "keywords": [
+      "gesture",
+      "drag",
+      "velocity",
+      "scroll"
+    ],
+    "description": "Track velocity using timestamps; arbitrate gestures; preserve logical state after cancellation; ensure equivalent accessible action."
+  },
+  {
+    "id": "motion/interruptible-motion",
+    "path": "skills/motion/interruptible-motion/SKILL.md",
+    "keywords": [
+      "interruptible",
+      "transition",
+      "spring",
+      "animation",
+      "gesture",
+      "state"
+    ],
+    "description": "On interruption, start from sampled position and velocity or use framework Animatable with cancellation. Separate semantic state and visual interpolation; never block required actions behind decorative motion. Use frame time, not frame count. For reduced motion preserve final state immediately. Test reversal, rapid taps, rotation and backgrounding."
+  },
+  {
+    "id": "motion/physics",
+    "path": "skills/motion/physics/SKILL.md",
+    "keywords": [
+      "spring",
+      "damping",
+      "inertia",
+      "squash",
+      "stretch"
+    ],
+    "description": "Use time-based damped oscillator, exponential decay and bounded deformation. Separate simulation from rendering; reduced-motion jumps to meaningful final state."
+  }
+]

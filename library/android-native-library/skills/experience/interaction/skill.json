@@ -1,0 +1,12 @@
+{
+  "id": "experience/interaction",
+  "path": "skills/experience/interaction/SKILL.md",
+  "keywords": [
+    "interaction",
+    "selection",
+    "feedback",
+    "haptics",
+    "gesture"
+  ],
+  "description": "Provide clear visual and semantic selected states; restrained haptics and interruptible feedback; avoid hidden critical actions; test touch and assistive input."
+}

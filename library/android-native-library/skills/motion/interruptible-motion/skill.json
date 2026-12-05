@@ -1,0 +1,13 @@
+{
+  "id": "motion/interruptible-motion",
+  "path": "skills/motion/interruptible-motion/SKILL.md",
+  "keywords": [
+    "interruptible",
+    "transition",
+    "spring",
+    "animation",
+    "gesture",
+    "state"
+  ],
+  "description": "On interruption, start from sampled position and velocity or use framework Animatable with cancellation. Separate semantic state and visual interpolation; never block required actions behind decorative motion. Use frame time, not frame count. For reduced motion preserve final state immediately. Test reversal, rapid taps, rotation and backgrounding."
+}

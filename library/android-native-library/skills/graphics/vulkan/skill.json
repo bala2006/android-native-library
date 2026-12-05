@@ -1,0 +1,12 @@
+{
+  "id": "graphics/vulkan",
+  "path": "skills/graphics/vulkan/SKILL.md",
+  "keywords": [
+    "vulkan",
+    "spir-v",
+    "gpu",
+    "compute",
+    "swapchain"
+  ],
+  "description": "Use only when measured needs justify it. Probe features; validate synchronization, swapchain recreation, memory lifetime and fallback; run validation layers."
+}

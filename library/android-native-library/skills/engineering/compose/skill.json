@@ -1,0 +1,12 @@
+{
+  "id": "engineering/compose",
+  "path": "skills/engineering/compose/SKILL.md",
+  "keywords": [
+    "compose",
+    "recomposition",
+    "layout",
+    "modifier",
+    "canvas"
+  ],
+  "description": "Hoist state; prefer stable immutable models; use constraints and semantics; isolate fast-changing draw state from composition. Test layout and recomposition."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "quality/visual-review",
+  "path": "skills/quality/visual-review/SKILL.md",
+  "keywords": [
+    "screenshot",
+    "visual",
+    "test",
+    "responsive",
+    "quality"
+  ],
+  "description": "Render and inspect representative screens at varied widths, font scales, locales and insets. Reject clipping, overlaps, unreadable data, inconsistent geometry."
+}

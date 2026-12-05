@@ -1,0 +1,15 @@
+{
+  "id": "graphics/render-backend-selection",
+  "path": "skills/graphics/render-backend-selection/SKILL.md",
+  "keywords": [
+    "render",
+    "backend",
+    "canvas",
+    "agsl",
+    "opengl",
+    "vulkan",
+    "gpu",
+    "capability"
+  ],
+  "description": "Choose Compose UI for controls and Canvas for vector art. Choose AGSL for pixel effects only when API 33+ and shader works. Move to GLES/Vulkan only with measurable requirement and proven device features. Reject Vulkan solely for a gradient or mascot. Probe capabilities, define quality tiers and fallback, measure actual frame time and battery."
+}

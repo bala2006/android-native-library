@@ -1,0 +1,12 @@
+{
+  "id": "design/adaptive-illustration",
+  "path": "skills/design/adaptive-illustration/SKILL.md",
+  "keywords": [
+    "illustration",
+    "aspect",
+    "ratio",
+    "vector",
+    "resize"
+  ],
+  "description": "Normalize art coordinates, preserve aspect ratio, separate decorative art from semantic controls. Adjust anchors and safe space, not text scale."
+}

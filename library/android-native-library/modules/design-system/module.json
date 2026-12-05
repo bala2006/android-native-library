@@ -1,0 +1,11 @@
+{
+  "id": "design-system",
+  "runtime": "android-compose",
+  "path": "modules/design-system/DesignTokens.kt",
+  "description": "Theme-scoped semantic geometry and shared stateless Compose controls",
+  "status": "unverified-android",
+  "files": [
+    "DesignTokens.kt",
+    "Components.kt"
+  ]
+}

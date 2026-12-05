@@ -1,0 +1,12 @@
+{
+  "id": "quality/accessibility",
+  "path": "skills/quality/accessibility/SKILL.md",
+  "keywords": [
+    "accessibility",
+    "talkback",
+    "contrast",
+    "touch",
+    "font"
+  ],
+  "description": "Use semantics, meaningful labels, focus order, 48dp targets, contrast and non-color signals. Test large text and reduced motion."
+}

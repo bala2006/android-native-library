@@ -1,0 +1,12 @@
+{
+  "id": "design/spatial-design",
+  "path": "skills/design/spatial-design/SKILL.md",
+  "keywords": [
+    "spacing",
+    "padding",
+    "margin",
+    "rhythm",
+    "gutter"
+  ],
+  "description": "Choose semantic 4/6/8-multiple tokens; group related items with smaller gaps; use larger gaps between sections; avoid blank filler. Verify baseline alignment and content fit."
+}

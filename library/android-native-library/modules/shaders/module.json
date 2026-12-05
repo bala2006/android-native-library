@@ -1,0 +1,7 @@
+{
+  "id": "shaders",
+  "runtime": "android-agsl",
+  "path": "modules/shaders/orb.agsl",
+  "description": "Code-driven soft orb shader",
+  "status": "unverified-android"
+}

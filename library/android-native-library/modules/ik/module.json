@@ -1,0 +1,7 @@
+{
+  "id": "ik",
+  "runtime": "kotlin-jvm",
+  "path": "modules/ik/Ik.kt",
+  "description": "Analytic two-bone inverse kinematics",
+  "status": "reference-code"
+}

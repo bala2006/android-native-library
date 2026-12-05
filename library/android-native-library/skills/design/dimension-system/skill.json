@@ -1,0 +1,13 @@
+{
+  "id": "design/dimension-system",
+  "path": "skills/design/dimension-system/SKILL.md",
+  "keywords": [
+    "dimension",
+    "height",
+    "width",
+    "size",
+    "dp",
+    "button"
+  ],
+  "description": "Use 4/6/8 multiples for intentional sizes and minimum heights; flexible measured widths remain continuous. Touch targets at least 48dp. Test text growth."
+}

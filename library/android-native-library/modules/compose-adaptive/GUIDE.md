@@ -1,0 +1,2 @@
+# Compose adapter
+Use geometry, design-system and character-art modules alongside Adaptive.kt. The grid uses shared theme spacing and a bounded scrolling viewport. PaperBird delegates to CreatureArt rather than maintaining a second drawing. The old standalone Tokens object was removed before release; use NativeDesign.tokens. Keep controls semantic and art decorative unless meaningful. Build and screenshot test in target app.

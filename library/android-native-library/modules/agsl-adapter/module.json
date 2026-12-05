@@ -1,0 +1,7 @@
+{
+  "id": "agsl-adapter",
+  "runtime": "android-compose",
+  "path": "modules/agsl-adapter/ShaderOrb.kt",
+  "description": "API-33 AGSL runtime shader with Canvas fallback",
+  "status": "unverified-android"
+}

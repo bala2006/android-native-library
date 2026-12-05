@@ -1,0 +1,14 @@
+{
+  "id": "quality/frame-budget",
+  "path": "skills/quality/frame-budget/SKILL.md",
+  "keywords": [
+    "frame",
+    "budget",
+    "jank",
+    "macrobenchmark",
+    "perfetto",
+    "baseline",
+    "profiles"
+  ],
+  "description": "Use measured refresh interval (16.67ms at 60Hz, 8.33ms at 120Hz); distinguish CPU, GPU, frame deadlines and startup. Use release/profileable benchmarks, JankStats or Perfetto as appropriate. Record p50/p95/p99 and device/thermal conditions. Fix dominant bottleneck first; no fabricated FPS."
+}

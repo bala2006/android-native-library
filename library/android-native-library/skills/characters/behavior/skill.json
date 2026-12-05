@@ -1,0 +1,12 @@
+{
+  "id": "characters/behavior",
+  "path": "skills/characters/behavior/SKILL.md",
+  "keywords": [
+    "mascot",
+    "behavior",
+    "emotion",
+    "state",
+    "animation"
+  ],
+  "description": "Map app events to idle, curious, select, progress, celebrate; blend or interrupt states cleanly; stop offscreen and offer static reduced-motion pose."
+}

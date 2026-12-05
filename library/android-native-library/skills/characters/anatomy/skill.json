@@ -1,0 +1,15 @@
+{
+  "id": "characters/anatomy",
+  "path": "skills/characters/anatomy/SKILL.md",
+  "keywords": [
+    "animal",
+    "bird",
+    "fox",
+    "reptile",
+    "turtle",
+    "cat",
+    "anatomy",
+    "character"
+  ],
+  "description": "Build recognizable silhouettes from normalized primitives and Bezier paths; separate species morphology (avian, biped, quadruped, serpentine, aquatic, arthropod) from style and rig."
+}
